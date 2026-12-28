@@ -227,7 +227,7 @@ class Event2021(Cog):
         )
         embed.description = _(
             "The most important currency in the game are the points, which are used in the shop to buy "
-            "stuff. The available points show how many ponts you have and how many you acquired in "
+            "stuff. The available points show how many points you have and how many you acquired in "
             "total.\n"
             "You can get points by sending (long) messages. Some shop items may help you get more. "
             "Be careful not to spam, server rules **still apply** during the event. "
@@ -624,7 +624,7 @@ class Event2021(Cog):
                     await ctx.reply(
                         _(
                             "💰️ You used the defuse kit on `{landmine.word}`, and defused "
-                            "<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a `{landmine.value}` points value."
+                            "<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a `{landmine.value}` points value. "
                             "You got {got_points} points, congratulations.",
                             landmine=landmine,
                             got_points=got_points,
@@ -637,7 +637,7 @@ class Event2021(Cog):
                     await ctx.reply(
                         _(
                             "💸️ You used the defuse kit on `{landmine.word}`, and defused "
-                            "<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a `{landmine.value}` points value."
+                            "<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a `{landmine.value}` points value. "
                             "You've lost {-got_points} points, because the value of the landmine was lower "
                             "than the defuse kit price. Sorry!",
                             landmine=landmine,
