@@ -4,11 +4,27 @@
 #
 msgid ""
 msgstr ""
-"POT-Creation-Date: 2023-12-11 11:44+0100\n"
+"POT-Creation-Date: 2026-12-28 23:28+0100\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: pygettext.py 1.5\n"
+
+#: ../cogs/balls.py:70
+msgid "Snowball and fireball commands"
+msgstr ""
+
+#: ../cogs/balls.py:195
+msgid "Throw snowballs at people."
+msgstr ""
+
+#: ../cogs/balls.py:250
+msgid "Throw fireballs at people."
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:25
+msgid "Voting"
+msgstr ""
 
 #: ../cogs/bots_list_and_voting.py:79
 msgid "Creates votes handlers for specific bots lists"
@@ -22,8 +38,83 @@ msgstr ""
 msgid "Handle users votes for top.gg"
 msgstr ""
 
-#: ../cogs/bots_list_and_voting.py:298
+#: ../cogs/bots_list_and_voting.py:308
 msgid "Sends the link you can use to vote for DuckHunt on bot lists"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:313
+msgid "Please wait while I check where you can vote..."
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:324
+msgid "You can vote !"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:325
+msgid "Thanks for supporting the bot by voting !"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:330
+msgid "You might be able to vote !"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:332
+msgid ""
+"Thanks for supporting the bot by voting as much as you can. It makes a "
+"difference !"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:337
+msgid "Oh no! No bot list is currently available for you to vote."
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:338
+msgid "There is nowhere for you to vote at the time !"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:340
+msgid ""
+"Thanks for supporting the bot. It makes a difference! \n"
+"Unfortunately, you voted everywhere you could for now, but you can check "
+"back in a few hours."
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:345
+msgid "Click me to vote"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:348
+#, python-brace-format
+msgid "You can vote on {bl_name}"
+msgstr ""
+
+#: ../cogs/bots_list_and_voting.py:356
+#, python-brace-format
+msgid "You might be able to vote on {bl_name}"
+msgstr ""
+
+#: ../cogs/buttons.py:44
+msgid "🔫 Bang"
+msgstr ""
+
+#: ../cogs/buttons.py:56
+msgid "🤗 Hug"
+msgstr ""
+
+#: ../cogs/buttons.py:68
+msgid "♻️ Reload"
+msgstr ""
+
+#: ../cogs/buttons.py:80
+msgid "Buy a magazine"
+msgstr ""
+
+#: ../cogs/buttons.py:92
+msgid "Buy a bullet"
+msgstr ""
+
+#: ../cogs/buttons.py:104
+msgid "🍀 Buy a clover"
 msgstr ""
 
 #: ../cogs/buttons.py:135
@@ -34,25 +125,356 @@ msgstr ""
 msgid "Create a GamePadView to allow playing the game with buttons."
 msgstr ""
 
+#: ../cogs/community.py:28
+#, python-brace-format
+msgid "{monitored_player.mention}, RPG cooldown: **{name}** expired."
+msgstr ""
+
 #: ../cogs/community.py:71
 msgid ""
 "Invite someone to the beta server, letting them try the bot before the others"
+msgstr ""
+
+#: ../cogs/community.py:341
+#, python-brace-format
+msgid ""
+"{rpg_role.mention}, you might want to click the reaction above/do what the "
+"bot says."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:39
+msgid "Hunting"
 msgstr ""
 
 #: ../cogs/ducks_hunting_commands.py:63
 msgid "Shoot at the duck that appeared first on the channel."
 msgstr ""
 
-#: ../cogs/ducks_hunting_commands.py:614
+#: ../cogs/ducks_hunting_commands.py:71 ../cogs/ducks_hunting_commands.py:773
+msgid ""
+"The bot is still starting up, please wait a minute and retry. Ducks haven't "
+"been lost."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:93
+#, python-brace-format
+msgid ""
+"☠️ It's a little cold in there... Maybe because **you are DEAD**! Have you "
+"tried eating BRAINS? `{ctx.prefix}revive`..."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:114
+#, python-brace-format
+msgid ""
+"🚰 Come on! Your clothes are wet, at least dry them (for **{time_delta}**) "
+"or something, or buy new ones (`{ctx.prefix}shop clothes`)"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:135
+#, python-brace-format
+msgid ""
+"⛔️ Oh no! Your weapon has been confiscated. Wait for freetime (`{ctx.prefix}"
+"freetime`), or buy it back in the shop (`{ctx.prefix}shop weapon`)"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:161
+#, python-brace-format
+msgid ""
+"💥 Your weapon was sabotaged and exploded in your face. You can thank "
+"{sabotager} for this bad joke."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:181
+#, python-brace-format
+msgid ""
+"☁️ Your weapon is jammed. Reload it to clean it up ! (`{ctx.prefix}reload`)"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:207
+#, python-brace-format
+msgid ""
+"🦉 Backpack empty! Buy magazines | **Bullets**: 0/{max_bullets} | Magazines: "
+"0/{max_magazines} [**Autoreload failed**]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:223
+#, python-brace-format
+msgid ""
+"🦉 Backpack empty! Buy bullets | **Bullets**: 0/{max_bullets} | Magazines: 0/"
+"{max_magazines} [**Autoreload failed**]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:243
+#, python-brace-format
+msgid ""
+"🦉 Magazine empty ! Reload or buy bullets | **Bullets**: 0/{max_bullets} | "
+"Magazines: {current_magazines}/{max_magazines}"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:265
+msgid "💥 Your weapon jammed. Reload it and consider buying grease next time."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:268
+msgid "💥 Your weapon jammed. Reload it and ponder how unlucky you are."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:309
+msgid ""
+"✨ You take the new homing bullets outside of their packaging, place them in "
+"your weapon and shoot with your eyes closed..."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:319
+msgid ""
+"... And the bullet flew straight into your face, killing you instantly. You "
+"should send your complaints to the CACAD. Your licence to kill saved your "
+"experience. [**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:327
+msgid ""
+"... And the bullet flew straight into your face, killing you instantly. You "
+"should send your complaints to the CACAD. At least, you had a ~~kill~~ "
+"suicide licence. [**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:335
+msgid ""
+"... And the bullet flew straight into your face, killing you instantly. You "
+"should send your complaints to the CACAD. [**WEAPON CONFISCATED**]"
+"[**MISSED**: -2 exp][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:341
+msgid "Signed up for the CACAD."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:426
+#, python-brace-format
+msgid ""
+"🔫 You missed the duck... And *almost* shot {player_name} in the head, "
+"missing them by a few hairs. Their orange coat saved them. [**MISSED**: -2 "
+"exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:447
+#, python-brace-format
+msgid ""
+"🔫 You took your weapon out, aimed it towards {player_name} head, but they "
+"had a pink coat just like yours. Using the power of love, you missed them on "
+"purpose, and hit the love tree 🌳. [**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:459
+#, python-brace-format
+msgid ""
+"🔫 You missed the duck... And you saw your bullet go towards {player_name} "
+"head, but they had a pink coat just like yours. Just like in the movies, by "
+"using the power of love, you made the bullet hit the love tree 🌳 instead. "
+"[**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:501
+msgid "🔫 You are now dead. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:508
+msgid "🔫 You commited suicide. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:515
+#, python-brace-format
+msgid ""
+"🔫 You took your weapon out, aiming it directly towards {player_name} head, "
+"and pulled the trigger. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:525
+msgid "🔫 You are now dead. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:532
+msgid ""
+"🔫 You commited suicide. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:539
+#, python-brace-format
+msgid ""
+"🔫 You took your weapon out, aiming it directly towards {player_name} head, "
+"and pulled the trigger. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:550
+msgid ""
+"🔫 You missed the duck... And shot yourself in the head. You died. You are "
+"legally allowed to kill ~~people~~yourself. [**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:558
+#, python-brace-format
+msgid ""
+"🔫 You missed the duck... And shot {player_name} in the head, killing them "
+"on the spot. You are legally allowed to kill people. [**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:568
+msgid ""
+"🔫 You missed the duck... And shot yourself in the head, dying instantly. "
+"[**WEAPON CONFISCATED**][**MISSED**: -2 exp][**MURDER**: -15 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:576
+#, python-brace-format
+msgid ""
+"🔫 You missed the duck... And shot {player_name} in the head, killing them "
+"on the spot. [**WEAPON CONFISCATED**][**MISSED**: -2 exp][**MURDER**: -15 "
+"exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:584
+msgid "Forgot to duck"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:591
+msgid ""
+"🌲 What did you try to aim at ? I guess you shot that tree, over here. "
+"[**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:610
+msgid ""
+"🔫 You took your weapon out, aiming it perfectly towards the duck, and "
+"almost pulled the trigger when you noticed the fluffy feathers were hiding a "
+"rifle of their own. [**REVOLUTION**: You died][**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:639
+msgid ""
+"🕵️ Woah there ! Calm down, there are no ducks. Your infrared detector stopped "
+"the shot."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:649
+msgid ""
+"❓️ What are you trying to kill exactly ? There are no ducks here. "
+"[**MISSED**: -2 exp]"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:657
 msgid "Reload your gun."
 msgstr ""
 
-#: ../cogs/ducks_hunting_commands.py:708
+#: ../cogs/ducks_hunting_commands.py:676
+#, python-brace-format
+msgid ""
+"Huh... You don't have a weapon, it has been confiscated. Wait for freetime "
+"(`{ctx.prefix}freetime`), or buy it back in the shop (`{ctx.prefix}shop "
+"weapon`)"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:688
+msgid "☀️️ You unjam your weapon !"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:702
+#, python-brace-format
+msgid ""
+"🦉 You reloaded your weapon | Bullets: {current_bullets}/{max_bullets} | "
+"Magazines: {current_magazines}/{max_magazines} "
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:716
+#, python-brace-format
+msgid ""
+"🦉 You don't need to reload your weapon | **Bullets**: {current_bullets}/"
+"{max_bullets} | Magazines: {current_magazines}/{max_magazines} "
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:749
+#, python-brace-format
+msgid ""
+"🦉 You don't have any magazines. `{ctx.prefix}shop magazine` | Bullets: "
+"{current_bullets}/{max_bullets} | **Magazines**: {current_magazines}/"
+"{max_magazines} "
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:765
 msgid "Hug the duck that appeared first on the channel."
 msgstr ""
 
+#: ../cogs/ducks_hunting_commands.py:785
+#, python-brace-format
+msgid "☠️ You are a little too dead to hug, go `{ctx.prefix}revive` yourself"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:792
+msgid "tree"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:793
+msgid "❌ I have no idea what you want to hug..."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:796
+msgid "🌳 You hugged the tree... Thanks!"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:809
+#, python-brace-format
+msgid ""
+"{you_mention} hugged the whole {target_mention} gang. IT'S A GROUP HUG!!! 💯"
+msgstr ""
+
 #: ../cogs/ducks_hunting_commands.py:840
+#, python-brace-format
+msgid ""
+"{you_mention} hugged {target_mention}. The developer of the bot is really "
+"happy that you love it."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:856
+#, python-brace-format
+msgid ""
+"{you_mention} hugged {target_mention}. They hate you even more for hugging "
+"them. Don't know why tho... Try shooting them in the face."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:866
+#, python-brace-format
+msgid ""
+"{you_mention}, you just hugged yourself. You feel a little lonely, don't you?"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:874
+#, python-brace-format
+msgid "{you_mention} hugged {target_mention}. They feel loved."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:888
+msgid "You hugged a tree, Wizzz?!"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:890
+msgid "What are you trying to hug, exactly? A tree?"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:897
 msgid "Revive yourself by eating brains"
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:909
+msgid "You are already alive and well."
+msgstr ""
+
+#: ../cogs/ducks_hunting_commands.py:922
+#, python-brace-format
+msgid "You eat {brains} 🧠 and regain consciousness."
+msgstr ""
+
+#: ../cogs/ducks_spawning_commands.py:37
+msgid "Admin: Spawning"
 msgstr ""
 
 #: ../cogs/ducks_spawning_commands.py:46
@@ -119,8 +541,47 @@ msgstr ""
 msgid "Show ducks currently on the channel"
 msgstr ""
 
+#: ../cogs/ducks_spawning_commands.py:198
+#, python-brace-format
+msgid ""
+"{ducks_spawned_count} ducks are on the channel, {ducks_left} ducks left to "
+"spawn today."
+msgstr ""
+
+#: ../cogs/ducks_spawning_commands.py:206
+#, python-brace-format
+msgid ""
+"{ducks_spawned_count} ducks are on the channel, {ducks_day} ducks left to "
+"spawn during the day and {ducks_night} during the night."
+msgstr ""
+
+#: ../cogs/ducks_spawning_commands.py:215
+msgid "Here's the list of ducks spawned :"
+msgstr ""
+
+#: ../cogs/ducks_spawning_commands.py:229
+#, python-brace-format
+msgid ""
+"{duck.category} ({duck.lives_left}/{duck_lives} lives), spawned {time_delta}."
+msgstr ""
+
 #: ../cogs/ducks_spawning_commands.py:243
 msgid "Removes all ducks from the channel"
+msgstr ""
+
+#: ../cogs/ducks_spawning_commands.py:254
+#, python-brace-format
+msgid "{ducks_spawned_count} ducks removed."
+msgstr ""
+
+#: ../cogs/emergencies.py:1
+msgid ""
+"The emergencies command group, allowing for finer control of the bot, raw "
+"debugging and statistics."
+msgstr ""
+
+#: ../cogs/emergencies.py:24
+msgid "Support team: emergencies"
 msgstr ""
 
 #: ../cogs/emergencies.py:36
@@ -173,6 +634,206 @@ msgid ""
 "the owners of every guild where DuckHunt is enabled."
 msgstr ""
 
+#: ../cogs/error_handling.py:52
+#, python-brace-format
+msgid ""
+"There was an error converting one of your arguments with "
+"{exception.converter}. The correct syntax would be `{command_invoke_help}`. "
+"The converter returned the following error: {original}"
+msgstr ""
+
+#: ../cogs/error_handling.py:61
+#, python-brace-format
+msgid ""
+"This command is missing an argument. The correct syntax would be "
+"`{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:67
+#, python-brace-format
+msgid ""
+"Too many quotes were provided in your message: don't forget to escape your "
+"quotes like this `\\{exception.quote}`. The correct syntax for the command "
+"is `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:75
+#, python-brace-format
+msgid ""
+"A space was expected after a closing quote, but I found {exception.char}. "
+"Please check that you are using the correct syntax: `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:82
+#, python-brace-format
+msgid ""
+"A closing quote was expected, but wasn't found. Don't forget to close your "
+"quotes with `{exception.close_quote}` at the end of your argument. Please "
+"check that you are using the correct syntax: `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:90
+#, python-brace-format
+msgid ""
+"Too many arguments were passed in this command. Please check that you are "
+"using the correct syntax: `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:96
+#, python-brace-format
+msgid ""
+"The way you are invoking this command is confusing me. The correct syntax "
+"would be `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:103
+#, python-brace-format
+msgid ""
+"An argument passed was incorrect. `{exception}`. Please check that you are "
+"using the correct syntax: `{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:110
+#, python-brace-format
+msgid ""
+"{exception} Please check that you are using the correct syntax: "
+"`{command_invoke_help}`."
+msgstr ""
+
+#: ../cogs/error_handling.py:126
+msgid "This command can only be used in a private message."
+msgstr ""
+
+#: ../cogs/error_handling.py:128
+msgid "This command cannot be used in a private message."
+msgstr ""
+
+#: ../cogs/error_handling.py:131
+#, python-brace-format
+msgid ""
+"Multiple errors were encountered when running your command: "
+"{exception.errors}"
+msgstr ""
+
+#: ../cogs/error_handling.py:135
+msgid "You need to be the owner of the bot to run that."
+msgstr ""
+
+#: ../cogs/error_handling.py:151
+msgid "You need to be in a NSFW channel to run that."
+msgstr ""
+
+#: ../cogs/error_handling.py:158
+#, python-brace-format
+msgid ""
+"You need to be in the {correct_guild.name} server "
+"(`{exception.must_be_in_guild_id}`)."
+msgstr ""
+
+#: ../cogs/error_handling.py:164
+#, python-brace-format
+msgid "You need to be in a server with ID {exception.must_be_in_guild_id}."
+msgstr ""
+
+#: ../cogs/error_handling.py:173
+#, python-brace-format
+msgid ""
+"You need to be in the {correct_channel.name} channel "
+"(`{exception.must_be_in_channel_id}`)."
+msgstr ""
+
+#: ../cogs/error_handling.py:179
+#, python-brace-format
+msgid "You need to be in a channel with ID {exception.must_be_in_channel_id}."
+msgstr ""
+
+#: ../cogs/error_handling.py:185
+#, python-brace-format
+msgid ""
+"You don't have enough experience to enjoy this item. You'd need at least "
+"{exception.needed} exp, but you only have {exception.having}."
+msgstr ""
+
+#: ../cogs/error_handling.py:191
+#, python-brace-format
+msgid ""
+"Your access level is too low : you have an access level of "
+"{exception.current_access.name}, and you need at least "
+"{exception.required_access.name}."
+msgstr ""
+
+#: ../cogs/error_handling.py:200
+msgid ""
+"The game isn't running on this channel. Admins can disable this message by "
+"running `dh!settings channel_disabled_message False`, or can enable the "
+"channel with `dh!settings enabled True`."
+msgstr ""
+
+#: ../cogs/error_handling.py:213
+msgid ""
+"Landmines commands cannot be ran on this channel. Admins can disable this "
+"message by running `dh!settings channel_disabled_message False`, or can "
+"enable the channel with `dh!settings landmines_commands_enabled True`."
+msgstr ""
+
+#: ../cogs/error_handling.py:225
+#, python-brace-format
+msgid "Check error running this command: {err_data}"
+msgstr ""
+
+#: ../cogs/error_handling.py:237
+msgid "The provided command was not found."
+msgstr ""
+
+#: ../cogs/error_handling.py:239
+msgid "That command has been disabled."
+msgstr ""
+
+#: ../cogs/error_handling.py:242
+msgid ""
+"There was an error running the specified command. Contact the bot admins."
+msgstr ""
+
+#: ../cogs/error_handling.py:263
+#, python-brace-format
+msgid "This command is overused. Please try again {some_time}."
+msgstr ""
+
+#: ../cogs/error_handling.py:283
+msgid ""
+"This should not have happened. A command raised an error that does not comes "
+"from CommandError. Please inform the owner."
+msgstr ""
+
+#: ../cogs/error_handling.py:295
+#, python-brace-format
+msgid ""
+"You are above the limits of DuckHunt database. Try to reduce your "
+"expectations. Database message: `{exception}`"
+msgstr ""
+
+#: ../cogs/error_handling.py:302
+#, python-brace-format
+msgid "Missing permissions, please check I can embed links here. `{exception}`"
+msgstr ""
+
+#: ../cogs/error_handling.py:307
+msgid "Missing permissions, please check I can add reactions here."
+msgstr ""
+
+#: ../cogs/error_handling.py:312
+msgid ""
+"This should not have happened. A command raised an error that does not come "
+"from CommandError, and isn't handled by our error handler. Please inform the "
+"owner."
+msgstr ""
+
+#: ../cogs/fun_of_the_eyes.py:1
+msgid ""
+"Some commands for the bot owner.\n"
+"Testing in progress, please keep the lights off."
+msgstr ""
+
 #: ../cogs/fun_of_the_eyes.py:158
 msgid ""
 "Content-aware carving of an image/avatar, resizing it to reduce the width "
@@ -206,6 +867,35 @@ msgid ""
 "    browser"
 msgstr ""
 
+#: ../cogs/help_command.py:43
+msgid "DuckHunt help"
+msgstr ""
+
+#: ../cogs/help_command.py:48
+msgid ""
+"**Welcome to DuckHunt**\n"
+"\n"
+"This is a help command designed to let you find all the commands in the "
+"bot.\n"
+"However, it's *not* the best way to get started with it. I suggest reading "
+"the wiki instead, here's [a link](https://duckhunt.me/docs).\n"
+"If you have questions, you can DM the bot, or join the [support server]"
+"(https://duckhunt.me/support).\n"
+"Thanks for playing."
+msgstr ""
+
+#: ../cogs/help_command.py:58 ../cogs/help_command.py:98
+#: ../cogs/help_command.py:139 ../cogs/help_command.py:164
+#, python-brace-format
+msgid "Use {prefix}{help} [command] for more info on a command."
+msgstr ""
+
+#: ../cogs/help_command.py:76 ../cogs/help_command.py:116
+#: ../cogs/help_command.py:151
+#, python-brace-format
+msgid "{cog} help"
+msgstr ""
+
 #: ../cogs/help_command.py:258
 msgid "Buttons to direct user to a cog help."
 msgstr ""
@@ -226,11 +916,43 @@ msgstr ""
 msgid "Show buttons for all the commands and groups in a cog or a group."
 msgstr ""
 
-#: ../cogs/inventory_commands.py:27
+#: ../cogs/help_command.py:389
+msgid "... More available online"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:34
+msgid "Inventory"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:44
+msgid "Watch paint dry."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:52 ../cogs/inventory_commands.py:86
+msgid "You stopped watching."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:54
+msgid "Watching paint dry"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:55
+msgid "Paint is wet..."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:94
+msgid "✨ The paint is dry now. Check your inventory. ✨"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:102
+msgid "Paint is dry now."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:121
 msgid "Alias for dh!inv use, so that you can just type dh!use instead."
 msgstr ""
 
-#: ../cogs/inventory_commands.py:35
+#: ../cogs/inventory_commands.py:129
 msgid ""
 "Show your inventory content.\n"
 "\n"
@@ -239,38 +961,200 @@ msgid ""
 "Server administrators can disable inventory usage on specific channels."
 msgstr ""
 
-#: ../cogs/inventory_commands.py:82
+#: ../cogs/inventory_commands.py:141
+msgid "Your inventory"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:157 ../utils/inventory_items.py:192
+msgid "A lot of air and a starved mosquito."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:161
+#, python-brace-format
+msgid "`{prefix}inv use shortcode` to use an item"
+msgstr ""
+
+#: ../cogs/inventory_commands.py:176
 msgid "Give something to some player."
 msgstr ""
 
-#: ../cogs/inventory_commands.py:100
+#: ../cogs/inventory_commands.py:185 ../cogs/inventory_commands.py:216
+msgid "❌ Unknown item."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:190
+#, python-brace-format
+msgid "👌 Item has been given to {target.name}."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:194
 msgid "Use one of the items in your inventory."
 msgstr ""
 
-#: ../cogs/landmines.py:177
+#: ../cogs/inventory_commands.py:202
+msgid "❌ Items usage is disabled on this channel."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:208
+msgid "❌ The number of items to use must be a number greater or equal to 1."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:222
+msgid "❌ You can't use this item that many times."
+msgstr ""
+
+#: ../cogs/inventory_commands.py:225
+msgid "❌ You don't have that item."
+msgstr ""
+
+#: ../cogs/landmines.py:24
+msgid "Landmines"
+msgstr ""
+
+#: ../cogs/landmines.py:139
+#, python-brace-format
+msgid ""
+"💥 You stepped on a `{landmine.word}` landmine placed {td} ago by "
+"<@{placed_by_member.user_id}>. It exploded, taking away **{explosion_value} "
+"points** from your account.\n"
+"\n"
+"<@{placed_by_member.user_id}> message:\n"
+"{message_text}"
+msgstr ""
+
+#: ../cogs/landmines.py:154
+#, python-brace-format
+msgid ""
+"💥 You stepped on a `{landmine.word}` landmine placed {td} ago by "
+"<@{placed_by_member.user_id}>. It exploded, taking away **{explosion_value} "
+"points** from your account.\n"
+"\n"
+msgstr ""
+
+#: ../cogs/landmines.py:180
 msgid ""
 "Alias for dh!landmine landmine, so that you can just type dh!place instead."
 msgstr ""
 
-#: ../cogs/landmines.py:189
+#: ../cogs/landmines.py:192
 msgid ""
 "Alias for dh!landmine defuse_kit, so that you can just type dh!defuse "
 "instead."
 msgstr ""
 
-#: ../cogs/landmines.py:199
+#: ../cogs/landmines.py:202
 msgid "This command group contains all commands related to \"Landmines\" game."
 msgstr ""
 
-#: ../cogs/landmines.py:209
+#: ../cogs/landmines.py:212
 msgid "View your event statistics."
 msgstr ""
 
-#: ../cogs/landmines.py:300
+#: ../cogs/landmines.py:220
+msgid "They can't play the game :("
+msgstr ""
+
+#: ../cogs/landmines.py:225
+#, python-brace-format
+msgid "{target.name} event statistics"
+msgstr ""
+
+#: ../cogs/landmines.py:229
+msgid ""
+"The most important currency in the game are the points, which are used in "
+"the shop to buy stuff. The available points show how many points you have "
+"and how many you acquired in total.\n"
+"You can get points by sending (long) messages. Some shop items may help you "
+"get more. Be careful not to spam, server rules **still apply** during the "
+"event. At the end of the game, the player having the greater amount of "
+"points will win."
+msgstr ""
+
+#: ../cogs/landmines.py:238
+msgid "Available"
+msgstr ""
+
+#: ../cogs/landmines.py:239
+#, python-brace-format
+msgid "{db_target.points_current} points"
+msgstr ""
+
+#: ../cogs/landmines.py:244
+msgid "Messages sent"
+msgstr ""
+
+#: ../cogs/landmines.py:246
+#, python-brace-format
+msgid "{db_target.messages_sent} ({db_target.words_sent} words)"
+msgstr ""
+
+#: ../cogs/landmines.py:254
+msgid "Points won by landmines"
+msgstr ""
+
+#: ../cogs/landmines.py:255
+#, python-brace-format
+msgid "{db_target.points_won} points"
+msgstr ""
+
+#: ../cogs/landmines.py:261
+msgid "Points recovered by defusing landmines"
+msgstr ""
+
+#: ../cogs/landmines.py:262
+#, python-brace-format
+msgid "{db_target.points_recovered} points"
+msgstr ""
+
+#: ../cogs/landmines.py:268
+msgid "Points acquired by talking"
+msgstr ""
+
+#: ../cogs/landmines.py:269
+#, python-brace-format
+msgid "{db_target.points_acquired} points"
+msgstr ""
+
+#: ../cogs/landmines.py:275
+msgid "Points exploded by stepping on mines"
+msgstr ""
+
+#: ../cogs/landmines.py:276
+#, python-brace-format
+msgid "{db_target.points_exploded} points"
+msgstr ""
+
+#: ../cogs/landmines.py:282
+msgid "Points spent in the shop"
+msgstr ""
+
+#: ../cogs/landmines.py:283
+#, python-brace-format
+msgid "{db_target.points_spent} points"
+msgstr ""
+
+#: ../cogs/landmines.py:289
+msgid ""
+"For more information on how to place a mine, run the `dh!lm landmines` "
+"command."
+msgstr ""
+
+#: ../cogs/landmines.py:303
 msgid "This command explains how to place a landmine"
 msgstr ""
 
-#: ../cogs/landmines.py:324
+#: ../cogs/landmines.py:309
+#, python-brace-format
+msgid ""
+"To place a landmine, send a DM to the bot with the following command: ```\n"
+"dh!landmine place {ctx.guild.id} your_mine_value your_mine_word "
+"a_message_to_send_when_the_mine_explodes\n"
+"```\n"
+"The value must be at least 50 points, and a word must be at least 3 "
+"characters long."
+msgstr ""
+
+#: ../cogs/landmines.py:327
 msgid ""
 "[THIS COMMAND WORKS IN DMs]\n"
 "Buy a landmine that will trigger on a specific word.\n"
@@ -285,7 +1169,62 @@ msgid ""
 "back."
 msgstr ""
 
+#: ../cogs/landmines.py:347
+msgid ""
+"❌ On what server do you want to place this landmine ? You need to add the "
+"Guild ID at the start of your command. See `dh!landmines landmine_how_to`"
+msgstr ""
+
+#: ../cogs/landmines.py:355
+msgid "❌ You aren't in that guild."
+msgstr ""
+
+#: ../cogs/landmines.py:359
+msgid "❌ A landmine must have a value higher than 50."
+msgstr ""
+
+#: ../cogs/landmines.py:365
+msgid "❌ The message left on the landmine must be less than 1500 characters."
+msgstr ""
+
+#: ../cogs/landmines.py:372
+msgid "❌ The word must only contain letters."
+msgstr ""
+
+#: ../cogs/landmines.py:390
+#, python-brace-format
+msgid ""
+"❌ This word is currently protected by {user}, you can't place a mine on it "
+"— {protect.message}."
+msgstr ""
+
+#: ../cogs/landmines.py:399
+#, python-brace-format
+msgid ""
+"❌ This word is currently protected by {user}, you can't place a mine on it."
+msgstr ""
+
+#: ../cogs/landmines.py:415
+#, python-brace-format
+msgid ""
+"❌ You don't have {value} points, you can't buy a landmine as powerful as "
+"this."
+msgstr ""
+
+#: ../cogs/landmines.py:425
+msgid ""
+"❌ You can't place a landmine without chatting on the server first. Please "
+"enter a discussion and place landmines then."
+msgstr ""
+
 #: ../cogs/landmines.py:443
+#, python-brace-format
+msgid ""
+"💣️ You placed a landmine on `{word}` that can give you at most `{base_value}"
+"` points."
+msgstr ""
+
+#: ../cogs/landmines.py:455
 msgid ""
 "Buy a shield that will be placed on a given word. A shield will defuse all "
 "landmines placed on that word,\n"
@@ -296,7 +1235,45 @@ msgid ""
 "You can however add a message that will be sent when trying to place a mine."
 msgstr ""
 
+#: ../cogs/landmines.py:468
+msgid "❌ Please give one valid words to protect."
+msgstr ""
+
+#: ../cogs/landmines.py:485
+#, python-brace-format
+msgid "❌ This word is already protected by {user}."
+msgstr ""
+
+#: ../cogs/landmines.py:496
+msgid ""
+"❌ You don't have 500 points, so you can't buy a shield to protect a word."
+msgstr ""
+
+#: ../cogs/landmines.py:513
+#, python-brace-format
+msgid "You placed a shield on `{word}` for 500 points."
+msgstr ""
+
+#: ../cogs/landmines.py:539
+#, python-brace-format
+msgid ""
+"- <@{placed_by_member.user_id}> mine for {value} points (placed {td} ago)"
+msgstr ""
+
+#: ../cogs/landmines.py:551
+#, python-brace-format
+msgid "You defused the following landmine for a value of {got_points} points."
+msgid_plural ""
+"You defused {n} landmines placed on that word, for a total value of "
+"{got_points} points."
+msgstr[0] ""
+msgstr[1] ""
+
 #: ../cogs/landmines.py:561
+msgid "There were no active landmines on that word to be defused."
+msgstr ""
+
+#: ../cogs/landmines.py:573
 msgid ""
 "Buy a defuse kit. You can use it on a sentence. If it's used, you collect "
 "the landmine value, minus the price\n"
@@ -306,8 +1283,87 @@ msgid ""
 "You need at least 30 points to use one."
 msgstr ""
 
-#: ../cogs/landmines.py:666
+#: ../cogs/landmines.py:585
+msgid "❌ Please give (as much) valid words as you want to the defuse kit."
+msgstr ""
+
+#: ../cogs/landmines.py:597
+msgid "❌ You don't have 30 points, so you can't buy a defuse kit."
+msgstr ""
+
+#: ../cogs/landmines.py:626
+#, python-brace-format
+msgid ""
+"💰️ You used the defuse kit on `{landmine.word}`, and defused "
+"<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a "
+"`{landmine.value}` points value. You got {got_points} points, "
+"congratulations."
+msgstr ""
+
+#: ../cogs/landmines.py:639
+msgid ""
+"💸️ You used the defuse kit on `{landmine.word}`, and defused "
+"<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a "
+"`{landmine.value}` points value. You've lost {-got_points} points, because "
+"the value of the landmine was lower than the defuse kit price. Sorry!"
+msgstr ""
+
+#: ../cogs/landmines.py:660
+#, python-brace-format
+msgid ""
+"♻️️ You didn't use the defuse kit, and sold it back to the shop. You are sure "
+"that there isn't any mine on any of those words: \n"
+"```\n"
+"{words}\n"
+"```"
+msgstr ""
+
+#: ../cogs/landmines.py:678
 msgid "Show statistics about landmines on this server."
+msgstr ""
+
+#: ../cogs/landmines.py:686
+msgid "Landmines statistics"
+msgstr ""
+
+#: ../cogs/landmines.py:719
+msgid "Players tracked"
+msgstr ""
+
+#: ../cogs/landmines.py:721
+msgid "Mines count"
+msgstr ""
+
+#: ../cogs/landmines.py:723
+#, python-brace-format
+msgid "{current_mines_count} mines placed, {total_mines_count} created"
+msgstr ""
+
+#: ../cogs/landmines.py:733
+msgid "Biggest active mine"
+msgstr ""
+
+#: ../cogs/landmines.py:735
+#, python-brace-format
+msgid ""
+"Valued at `{biggest_mine.value} ({letters} letters)`, placed by <@{user}>"
+msgstr ""
+
+#: ../cogs/landmines.py:743
+msgid "Players in the negative"
+msgstr ""
+
+#: ../cogs/landmines.py:747
+msgid "Event scoreboard"
+msgstr ""
+
+#: ../cogs/landmines.py:761
+#, python-brace-format
+msgid "{points} points"
+msgstr ""
+
+#: ../cogs/monitoring.py:1
+msgid "Bot monitoring."
 msgstr ""
 
 #: ../cogs/monitoring.py:32
@@ -318,6 +1374,15 @@ msgid ""
 "It returns the count of matching events."
 msgstr ""
 
+#: ../cogs/monitoring.py:68
+msgid "Support team: monitoring"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:20
+#: ../cogs/statistics_experience_commands.py:119
+msgid "Prestige"
+msgstr ""
+
 #: ../cogs/prestige_commands.py:26
 msgid "Prestige related commands. Reset your adventure for exclusive bonuses."
 msgstr ""
@@ -326,54 +1391,313 @@ msgstr ""
 msgid "More info about prestige"
 msgstr ""
 
-#: ../cogs/prestige_commands.py:137
+#: ../cogs/prestige_commands.py:46
+msgid "Prestige Information"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:50
+msgid ""
+"Prestige is a way for you to restart the DuckHunt adventure, resetting your "
+"account (experience, statistics, ...)\n"
+"In exchange for the reset, you'll get new items to help you progress "
+"faster.\n"
+"\n"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:56
+#, python-brace-format
+msgid ""
+"Prestige will be unlocked when you reach the maximum level. You are at {pct}"
+"% there (you need {missing_exp} more experience)."
+msgstr ""
+
+#: ../cogs/prestige_commands.py:64
+#, python-brace-format
+msgid ""
+"Prestige is available for you now ! Go ahead and use `{ctx.prefix}prestige "
+"confirm`. By using it now, you'll keep {kept_exp} exp."
+msgstr ""
+
+#: ../cogs/prestige_commands.py:73
+msgid "✨ Current prestige level ✨️"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:74
+#, python-brace-format
+msgid "You have reached level {level}"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:81
+msgid ""
+"**Remember**, using prestige means losing your statistics and most of your "
+"experience. However, you'll get the following items to help you"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:88
+msgid "Level 1"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:89
+msgid "**Unbreakable sunglasses**: Never buy sunglasses again"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:92
+msgid "Level 2"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:93
+msgid "**Coat colour**: Choose the colour of your coat"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:96
+msgid "Level 3"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:97
+msgid ""
+"**More experience**: Chance to get more experience equal to your prestige "
+"level for every natural spawn killed"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:100
+msgid "**Icelandic water**: Wet others for longer"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:100
+msgid "Level 4"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:102
+msgid "**Untearable coat**: Buy it for life"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:102
+msgid "Level 5"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:104
+msgid "Level 6"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:106
+msgid "**Military grade silencer**: Better silencers that last twice as long"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:110
+msgid "Level 7"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:111
+msgid "**Permanent licence to kill**: Secret DuckHunt service"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:114
+msgid "Level 8"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:115
+msgid "**Bigger ammo pack**: Load twice as many bullets in your gun"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:118
+msgid "**???**: Suggestions are welcome"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:118
+msgid "Level 9"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:128
 msgid ""
 "Execute the prestige process. Almost all of your hunting data **WILL** be "
 "deleted."
 msgstr ""
 
-#: ../cogs/prestige_commands.py:190
-msgid "Get some more experience..."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:237
+#: ../cogs/prestige_commands.py:142
+#, python-brace-format
 msgid ""
-"Check for age of the last message sent in the channel.\n"
-"If it's too old, consider the channel inactive and close the ticket."
+"❌ You haven't unlocked prestige yet. See `{ctx.prefix}prestige info` to "
+"learn more."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:745
+#: ../cogs/prestige_commands.py:153
+#, python-brace-format
+msgid "Prestige {old_prestige} -> {new_prestige}"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:162
+#, python-brace-format
+msgid "You used prestige after reaching {pct}% of the required threshold."
+msgstr ""
+
+#: ../cogs/prestige_commands.py:166
+msgid "✨ New run"
+msgstr ""
+
+#: ../cogs/prestige_commands.py:168
+#, python-brace-format
+msgid "You'll restart the game with {kept_exp} experience."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:201
+msgid "Support team: private messages"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:264
+msgid ""
+"Check for age of the last message sent in the thread.\n"
+"If it's too old, consider the thread inactive and close the ticket."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:318
+msgid "DM Timed Out"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:320
+msgid ""
+"Tickets expire after 24 hours of inactivity.\n"
+"Got a question? Ask it here or in [the support server](https://duckhunt.me/"
+"support).\n"
+"Thank you for using the DuckHunt ticket system!"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:327
+#: ../cogs/private_messages_support.py:813
+msgid "Support server"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:329
+#: ../cogs/private_messages_support.py:815
+msgid ""
+"For all your questions, there is a support server. Click [here](https://"
+"duckhunt.me/support) to join."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:583
+msgid ""
+"DMing any message to the bot will open a ticket.\n"
+"You have a question? [Ask it](https://dontasktoask.com) to our human "
+"volunteers.\n"
+"You opened the ticket by mistake? Type `close` (*once, no prefix needed*) "
+"and we, human volunteers will close it."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:590
+msgid "Support tickets are automatically archived after 24 hours of inactivity"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:636
+msgid "Attachments persistence"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:638
+msgid ""
+"Images and other attached data to the message will get deleted once your "
+"ticket is closed. Make sure to save them beforehand if you wish."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:668
+msgid "This is not how you invite DuckHunt."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:671
+msgid ""
+"To invite DuckHunt, you need :\n"
+"- To be a server Administrator.\n"
+"- To click on the [following link](https://duckhunt.me/invite)\n"
+"More info on [this guide](https://duckhunt.me/docs/bot-administration/admin-"
+"quickstart). If you need more help, you can ask here and we'll get back to "
+"you."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:678
+msgid "This is an automatic message."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:773
 msgid ""
 "The DuckHunt bot DMs are monitored. All of these commands are used to "
 "control the created channels, and to\n"
 "interact with remote users."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:756
+#: ../cogs/private_messages_support.py:784
 msgid ""
-"Close the opened DM channel. Will send a message telling the user that the "
-"DM was closed."
+"Close the opened DM thread. Will send a message telling the user that the DM "
+"was closed."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:813
+#: ../cogs/private_messages_support.py:802
+msgid "DM Closed"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:804
 msgid ""
-"Close the opened DM channel. Will not send a message, since it wasn't a "
+"Your support ticket was closed and the history archived. Thanks for using "
+"DuckHunt DM support. Keep in mind, sending another message here will open a "
+"new ticket!\n"
+"In the meantime, here's a nice duck picture for you to look at !"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:843
+msgid ""
+"Close the opened DM thread. Will not send a message, since it wasn't a "
 "support request."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:842
+#: ../cogs/private_messages_support.py:876
 msgid "Block the user from opening further DMs channels."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:853
+#: ../cogs/private_messages_support.py:898
 msgid "Send a tag to the user, as if you used the dh!tag command in his DMs."
 msgstr ""
 
-#: ../cogs/private_messages_support.py:894
+#: ../cogs/private_messages_support.py:932
+#, python-brace-format
+msgid "❌ Can't send a message to this user: {e}."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:935 ../cogs/tags.py:196
+msgid "❌ There is no tag with that name."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:939
 msgid ""
 "Suggest a new language to the user. This will show them a prompt asking them "
 "if they want to switch to this new\n"
 "language."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:965
+msgid "Language change offer"
+msgstr ""
+
+#: ../cogs/private_messages_support.py:969
+#, python-brace-format
+msgid ""
+"DuckHunt support suggests you change your personal language from "
+"{current_language} to {suggested_language}. This will translate all the "
+"messages you get in private message from DuckHunt to {suggested_language}."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:983
+msgid ""
+"Press ✅ to accept the change, or do nothing to reject. Use the [dh!settings "
+"my_lang language_code] command in a game channel to edit later."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:1015
+msgid "Your language preference wasn't changed."
+msgstr ""
+
+#: ../cogs/private_messages_support.py:1027
+#, python-brace-format
+msgid "Your preferred language is now {new_language}."
+msgstr ""
+
+#: ../cogs/random_ducks.py:13
+msgid "Images"
 msgstr ""
 
 #: ../cogs/random_ducks.py:20
@@ -384,6 +1708,10 @@ msgid ""
 "\n"
 "You can specify if you want a background or not for your random duck, and it "
 "defaults to yes."
+msgstr ""
+
+#: ../cogs/random_ducks.py:31
+msgid "That artist is not known. Choose either Calgeka or Globloxmen."
 msgstr ""
 
 #: ../cogs/rest_api.py:14
@@ -475,8 +1803,23 @@ msgid ""
 "Get some global statistics about the bot."
 msgstr ""
 
+#: ../cogs/settings_commands.py:1
+msgid ""
+"Commands to change settings in a channel/server\n"
+"\n"
+"These commands act where they are typed!"
+msgstr ""
+
+#: ../cogs/settings_commands.py:37
+msgid "Admin: Settings"
+msgstr ""
+
 #: ../cogs/settings_commands.py:43
 msgid "Commands to view and edit settings"
+msgstr ""
+
+#: ../cogs/settings_commands.py:50
+msgid "You can view the channel settings here: "
 msgstr ""
 
 #: ../cogs/settings_commands.py:57
@@ -487,12 +1830,24 @@ msgstr ""
 msgid "Restore default settings for DuckHunt V4."
 msgstr ""
 
+#: ../cogs/settings_commands.py:106
+msgid "Defaults settings have been restored."
+msgstr ""
+
 #: ../cogs/settings_commands.py:113
 msgid "Restore similar settings to DuckHunt V3, if that's your thing."
 msgstr ""
 
+#: ../cogs/settings_commands.py:153
+msgid "DHV3-Like settings have been applied to this channel."
+msgstr ""
+
 #: ../cogs/settings_commands.py:160
 msgid "Set the bot for a more casual experience."
+msgstr ""
+
+#: ../cogs/settings_commands.py:207
+msgid "Casual mode settings have been applied to this channel."
 msgstr ""
 
 #: ../cogs/settings_commands.py:214
@@ -503,6 +1858,10 @@ msgid ""
 "For experienced hunters only."
 msgstr ""
 
+#: ../cogs/settings_commands.py:256
+msgid "Hardcore mode settings have been applied to this channel."
+msgstr ""
+
 #: ../cogs/settings_commands.py:263
 msgid ""
 "Haunted house gamemode.\n"
@@ -510,6 +1869,10 @@ msgid ""
 "There will be almost only ghost ducks.\n"
 "\n"
 "All the other settings are reset to their default values."
+msgstr ""
+
+#: ../cogs/settings_commands.py:291
+msgid "👻 Haunted House settings have been applied to this channel."
 msgstr ""
 
 #: ../cogs/settings_commands.py:298
@@ -522,6 +1885,10 @@ msgid ""
 "All the other settings are reset to their default values."
 msgstr ""
 
+#: ../cogs/settings_commands.py:317
+msgid "🤖 Robot fest settings have been applied to this channel."
+msgstr ""
+
 #: ../cogs/settings_commands.py:324
 msgid ""
 "Hydra gamemode.\n"
@@ -530,6 +1897,10 @@ msgid ""
 "This actually just set spawn_weight_moad_ducks to 100.\n"
 "\n"
 "All the other settings are reset to their default values."
+msgstr ""
+
+#: ../cogs/settings_commands.py:343
+msgid "🐙 Hydra settings have been applied to this channel."
 msgstr ""
 
 #: ../cogs/settings_commands.py:359
@@ -544,6 +1915,10 @@ msgid ""
 "All the other settings are reset to their default values."
 msgstr ""
 
+#: ../cogs/settings_commands.py:385
+msgid "☢ Nuclear radiation settings have been applied to this channel 🍀."
+msgstr ""
+
 #: ../cogs/settings_commands.py:392
 msgid ""
 "Australia (reverse) gamemode.\n"
@@ -551,6 +1926,10 @@ msgid ""
 "Babies must be killed but not the others !\n"
 "\n"
 "All the other settings are reset to their default values."
+msgstr ""
+
+#: ../cogs/settings_commands.py:414
+msgid "🦘 Australia settings have been applied to this channel."
 msgstr ""
 
 #: ../cogs/settings_commands.py:421
@@ -562,6 +1941,10 @@ msgid ""
 "All the other settings are reset to their default values."
 msgstr ""
 
+#: ../cogs/settings_commands.py:440
+msgid "There will be very big ducks on this channel."
+msgstr ""
+
 #: ../cogs/settings_commands.py:447
 msgid ""
 "Math lessons gamemode.\n"
@@ -571,1932 +1954,15 @@ msgid ""
 "All the other settings are reset to their default values."
 msgstr ""
 
+#: ../cogs/settings_commands.py:465
+msgid "Your math test will start soon."
+msgstr ""
+
 #: ../cogs/settings_commands.py:474
 msgid ""
 "Change/view the server prefix.\n"
 "\n"
 "Note that some prefixes are global and can't be edited."
-msgstr ""
-
-#: ../cogs/settings_commands.py:515
-msgid ""
-"Change/view the server language.\n"
-"\n"
-"Specify the server language as a 2/5 letters code. For example, if you live "
-"in France, you'd use fr or fr_FR.\n"
-"In Québec, you could use fr_CA."
-msgstr ""
-
-#: ../cogs/settings_commands.py:573
-msgid ""
-"Specify whether the bot should use webhooks to communicate in this channel.\n"
-"\n"
-"Webhooks allow for custom avatars and usernames. However, there is a Discord "
-"limit of 10 webhooks per channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:594
-msgid ""
-"This controls if hunters can use special items they earned somewhere else on "
-"this channel...\n"
-"\n"
-"For example, this will allow/deny use of the \"box of foie gras\" dropped by "
-"the boss on the Official Support\n"
-"Server."
-msgstr ""
-
-#: ../cogs/settings_commands.py:616
-msgid ""
-"Add a new webhook to the channel, to get better rate limits handling. "
-"Remember the 10 webhooks/channel limit."
-msgstr ""
-
-#: ../cogs/settings_commands.py:656
-msgid "Allow ducks to use emojis when they spawn."
-msgstr ""
-
-#: ../cogs/settings_commands.py:678
-msgid "Allow ducks to spawn."
-msgstr ""
-
-#: ../cogs/settings_commands.py:710
-msgid ""
-"Change the tax taken from users when they *send* some experience to another "
-"player."
-msgstr ""
-
-#: ../cogs/settings_commands.py:740
-msgid ""
-"Control if users might be pinged when they get killed. It's recommanded to "
-"set this to False on big servers."
-msgstr ""
-
-#: ../cogs/settings_commands.py:769
-msgid ""
-"When hurting super ducks and the like, show how many lives the ducks have "
-"left."
-msgstr ""
-
-#: ../cogs/settings_commands.py:798
-msgid ""
-"Set how likely it is that a hunter will kill someone when missing a shot."
-msgstr ""
-
-#: ../cogs/settings_commands.py:829
-msgid ""
-"Set how likely it is that a hunter will frighten a duck when shooting.\n"
-"Remember, the silencer sets this to 0% for a hunter."
-msgstr ""
-
-#: ../cogs/settings_commands.py:860
-msgid ""
-"Set the minimum experience a clover will give. Might be negative for "
-"funsies :)"
-msgstr ""
-
-#: ../cogs/settings_commands.py:898
-msgid ""
-"Set the maximum experience a clover will give. Might be negative for "
-"funsies :)"
-msgstr ""
-
-#: ../cogs/settings_commands.py:929
-msgid "Set the normal amount of experience a duck will give when killed."
-msgstr ""
-
-#: ../cogs/settings_commands.py:958
-msgid ""
-"Set the additional amount of experience given for every life of a super duck."
-msgstr ""
-
-#: ../cogs/settings_commands.py:988
-msgid "Set the amount of ducks that will spawn every day"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1063
-msgid ""
-"Set a duck probability to spawn to a certain weight. The higher the weight, "
-"the more probability for it to spawn."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1109
-msgid "Set for how many seconds a duck will stay on the channel before leaving"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1149
-msgid "Set the minimum lives of a super duck"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1188
-msgid "Set the maximum lives of a super duck"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1227
-msgid "Avoid references to triggering actions/words."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1258
-msgid ""
-"Set the night time. Only some exclusive ducks spawn during the night.\n"
-"\n"
-"Times are specified in UTC. The bot does *not* honor daylight savings time "
-"(DST). You might need to edit this\n"
-"setting twice a year if you care about DST"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1360
-msgid ""
-"Enable/disable the DuckHunt API for this channel. Will give you an API key, "
-"keep that private."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1403
-msgid ""
-"Enable or disable the channel disabled message that tells you that you've "
-"ran a command in a channel that isn't enabled."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1427
-msgid ""
-"Commands to edit auto roles. Auto roles are roles that are given "
-"automatically to members once they reach a\n"
-"certain DH level.\n"
-"\n"
-"To work properly, roles must all be BELOW DuckHunt top role in the server "
-"hierarchy."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1523
-msgid ""
-"Commands to edit auto prestige roles. Auto prestige roles are roles that are "
-"given automatically to members once\n"
-"they reach a certain prestige level.\n"
-"\n"
-"To work properly, roles must all be BELOW DuckHunt top role in the server "
-"hierarchy."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1603
-msgid ""
-"Commands to edit permissions.\n"
-"\n"
-"BANNED = 0\n"
-"DEFAULT = 50\n"
-"TRUSTED = 100\n"
-"MODERATOR = 200\n"
-"ADMIN = 300\n"
-"BOT_MODERATOR = 500\n"
-"BOT_OWNER = 600"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1620
-msgid "View the current permissions"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1655
-msgid "Edit the current permissions for a specific user"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1693
-msgid ""
-"Allow the landmines game to take place here.\n"
-"\n"
-"This means that messages sent here will award points, and mines can be "
-"stpped on here."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1731
-msgid ""
-"Allow landmines commands to be ran in this channel.\n"
-"\n"
-"This is useful to limit defuses, stats and more to a selected channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1765
-msgid "Set your preference on whether replies from the bot should ping you"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1783
-msgid ""
-"Change/view your own language.\n"
-"\n"
-"Specify your language as a 2/5 letters code. For example, if you live in "
-"France, you'd use fr or fr_FR.\n"
-"In Québec, you could use fr_CA.\n"
-"\n"
-"Some messages will use your preferred language, usually when the bot "
-"communicates with you in DM."
-msgstr ""
-
-#: ../cogs/shopping_commands.py:41
-msgid "Buy items here"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:55
-msgid "Adds a bullet to your current magazine. [7 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:96
-msgid "Adds a magazine in your backpack. [13 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:142
-msgid "Buy AP ammo to double the damage you do to super ducks. [15 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:202
-msgid ""
-"Buy Explosive ammo to TRIPLE the damage you do to super ducks. [25 exp/24 "
-"hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:256
-msgid "Buy back your weapon from the police if it was confiscated. [30 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:289
-msgid "Add some grease in your weapon to prevent jamming. [8 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:326
-msgid "Add a sight to your weapon to improve accuracy. [6 exp/12 shots]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:361
-msgid ""
-"Add an infrared detector to your weapon. Save bullets and shots. [15 exp/6 "
-"shots]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:396
-msgid "Add a silencer to your weapon to prevent scaring ducks. [5 exp/24* hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:449
-msgid ""
-"Buy a 4-Leaf clover to get more exp for every duck you kill :). [13 exp/24 "
-"hrs]\n"
-"\n"
-"You can always buy a new clover during the florist event, but the price will "
-"be doubled if you had a clover already."
-msgstr ""
-
-#: ../cogs/shopping_commands.py:533
-msgid "Protects from mirror-induced glare. [5 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:575
-msgid "A new set of clothes. Useful if you are wet. [7 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:602
-msgid "Clean your gun, removing sabotage and sand. [7 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:633
-msgid "Dazzle another hunter using the power of sunlight. [7 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:691
-msgid ""
-"Throw sand into another player weapon.\n"
-"This will increase their jamming chances for their next shot. [7 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:735
-msgid ""
-"Throw a bucket of water on the hunter of your choice,\n"
-"forcing them to wait 1h for their clothes to dry before hunting again. [10 "
-"exp/1* hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:803
-msgid ""
-"Sabotage the weapon of another player.\n"
-"Their gun will jam and explode in their face the next time they press the "
-"trigger. [14* exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:871
-msgid "Place a decoy to make a duck spawn in the next 10 minutes. [8 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:913
-msgid "Spawn a fake duck in exactly 90 seconds. [15 exp]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:963
-msgid ""
-"Protect yourself from water. If you are already wet, it also can be used as "
-"a change. [15 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:1021
-msgid ""
-"Avoid penalties if you accidentally kill another hunter. [15 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:1063
-msgid ""
-"Automatically reloads your weapon every time it's necessary. [35 exp/24 hrs]"
-msgstr ""
-
-#: ../cogs/shopping_commands.py:1095
-msgid ""
-"Never miss a shot again with Homing Projectiles. [150 exp/Limited Duration]"
-msgstr ""
-
-#: ../cogs/simple_commands.py:95
-msgid ""
-"Check that the bot is online, give the latency between the bot and Discord "
-"servers."
-msgstr ""
-
-#: ../cogs/simple_commands.py:112
-msgid "Returns the wiki URL"
-msgstr ""
-
-#: ../cogs/simple_commands.py:123
-msgid "Get the URL to invite the bot"
-msgstr ""
-
-#: ../cogs/simple_commands.py:131
-msgid "Get a discord invite to the support server."
-msgstr ""
-
-#: ../cogs/simple_commands.py:139
-msgid ""
-"Get the time when you'll get free magazines and your weapon back from the "
-"police"
-msgstr ""
-
-#: ../cogs/simple_commands.py:161
-msgid "Get the bot prefixes"
-msgstr ""
-
-#: ../cogs/simple_commands.py:190
-msgid "Thanks to those fine people who (helped) make the bot"
-msgstr ""
-
-#: ../cogs/simple_commands.py:278
-msgid "Thanks to those fine people who (helped) translate the bot"
-msgstr ""
-
-#: ../cogs/simple_commands.py:303
-msgid "For when you misspell the pan command."
-msgstr ""
-
-#: ../cogs/simple_commands.py:313
-msgid "For when you misspell the reload command."
-msgstr ""
-
-#: ../cogs/simple_commands.py:321
-msgid "I only get one eye"
-msgstr ""
-
-#: ../cogs/simple_commands.py:329
-msgid "Who doesn't need eyes"
-msgstr ""
-
-#: ../cogs/simple_commands.py:337
-msgid "I hav long nek"
-msgstr ""
-
-#: ../cogs/simple_commands.py:348
-msgid "It's impossible."
-msgstr ""
-
-#: ../cogs/simple_commands.py:363
-msgid ""
-"Vote for a boss to spawn for a minute.\n"
-"This is an unfair vote: while it needs people to vote quickly for a boss,\n"
-"if someone vote against, the boss won't spawn."
-msgstr ""
-
-#: ../cogs/simple_commands.py:447
-msgid "Who doesn't need cows ?"
-msgstr ""
-
-#: ../cogs/simple_commands.py:460
-msgid "When you don't have eyes"
-msgstr ""
-
-#: ../cogs/simple_commands.py:468
-msgid "I guess that just says ¯\\_(ツ)_/¯"
-msgstr ""
-
-#: ../cogs/simple_commands.py:476
-msgid "When you need some good laughs"
-msgstr ""
-
-#: ../cogs/simple_commands.py:484
-msgid ""
-"See the current global event.\n"
-"\n"
-"Events are rolled by the bot at the start of each hour, and last for one "
-"full hour.\n"
-"Many events exist, and you will want to take advantage of seeing them, as "
-"they can bring you luck, money or even\n"
-"better : EXPERIENCE !"
-msgstr ""
-
-#: ../cogs/simple_commands.py:522
-msgid "This returns the current bot time."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:65
-msgid "Get some quickstats about yourself (or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:129
-msgid "Get shooting stats (for you or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:345
-msgid "Get best times to kill of ducks (for you or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:383
-msgid "Get number of each type of duck killed (for you or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:410
-msgid "Get number of each type of duck hugged (for you or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:443
-msgid "Get number of each type of duck hurt (for you or someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:466
-msgid ""
-"Get number of each type of duck that resisted a shot (for you or someone "
-"else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:497
-msgid ""
-"Get number of each type of duck that fled following a shot (for you or "
-"someone else)."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:520
-msgid "Show your/someone else achievements in the channel"
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:546
-msgid "Send some of your experience to another player."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:603
-msgid "Give some experience to another player. This is a cheat."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:634
-msgid "Who's the best ?"
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:651
-msgid ""
-"Delete scores for a specific user from the channel. The target can be an ID "
-"or a mention.\n"
-"\n"
-"Use an ID if the user you want to remove has since left the server.\n"
-"Data will not be recoverable, and there is no confirmation dialog. Type with "
-"caution.\n"
-"\n"
-"If you need a backup of the user data, you can use the DuckHunt API to "
-"download the scores and statistics."
-msgstr ""
-
-#: ../cogs/statistics_experience_commands.py:677
-msgid ""
-"Delete scores for all users on this channel or on the specified channel ID.\n"
-"\n"
-"Data will not be recoverable, and there is no confirmation dialog. Type with "
-"caution.\n"
-"This command will execute on the *current channel* if no ID is provided.\n"
-"If you pass an ID, the bot will check whether the channel still exist. If it "
-"does, it'll refuse to delete to\n"
-"prevent mistakes. You'll have to run the command in the correct channel. If "
-"it doesn't, but the channel was in\n"
-"the same guild/server, scores will be deleted.\n"
-"\n"
-"If you need a backup of the channel data, you can use the DuckHunt API to "
-"download the scores and statistics for\n"
-"everyone who ever played.\n"
-"\n"
-"Note that the channel itself wont be deleted, only the scores are."
-msgstr ""
-
-#: ../cogs/support_server_commands.py:153
-msgid "Check the status of every shard the bot is hosting."
-msgstr ""
-
-#: ../cogs/support_server_commands.py:181
-msgid ""
-"Shows a paginator with the most used commands on the bot. This is the poor "
-"version of a bot analytics.\n"
-"The counters get reset every time the bot reboot."
-msgstr ""
-
-#: ../cogs/support_server_commands.py:200
-msgid ""
-"Shows a paginator with the users that have used the bot the most. This is "
-"again the poor version of a bot analytics.\n"
-"The counters get reset every time the bot reboot."
-msgstr ""
-
-#: ../cogs/tags.py:182
-msgid ""
-"Show a given tag based on the name.\n"
-"\n"
-"The command accept tags names or aliases, and will display then in a nice "
-"paginator, directly in discord.\n"
-"You can click the link in the title to read the tag online if you prefer.\n"
-"\n"
-"You can add mentions at the end of your message to allow others to control "
-"the tag pagination too."
-msgstr ""
-
-#: ../cogs/tags.py:200
-msgid "Commands to interact with tags : creations, editions, deletions, ..."
-msgstr ""
-
-#: ../cogs/tags.py:208
-msgid ""
-"Create a new tag. The tag name must not be an existing tag or tag alias."
-msgstr ""
-
-#: ../cogs/tags.py:235
-msgid ""
-"Alias an existing tag to a new name.\n"
-"This is useful to give the same tag multiple names, and be able to edit them "
-"in sync."
-msgstr ""
-
-#: ../cogs/tags.py:272
-msgid "Edit an existing tag, changing the text."
-msgstr ""
-
-#: ../cogs/tags.py:310
-msgid "Delete an existing tag."
-msgstr ""
-
-#: ../cogs/tags.py:334
-msgid "List all the existing tags."
-msgstr ""
-
-#: ../cogs/tags.py:345
-msgid ""
-"View the raw version of the tag, with markdown escaped. This is useful to "
-"use as a base for editing a tag."
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:25
-msgid "Voting"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:303
-msgid "Please wait while I check where you can vote..."
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:314
-msgid "You can vote !"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:315
-msgid "Thanks for supporting the bot by voting !"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:320
-msgid "You might be able to vote !"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:322
-msgid ""
-"Thanks for supporting the bot by voting as much as you can. It makes a "
-"difference !"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:327
-msgid "Oh no! No bot list is currently available for you to vote."
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:328
-msgid "There is nowhere for you to vote at the time !"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:330
-msgid ""
-"Thanks for supporting the bot. It makes a difference! \n"
-"Unfortunately, you voted everywhere you could for now, but you can check "
-"back in a few hours."
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:335
-msgid "Click me to vote"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:338
-#, python-brace-format
-msgid "You can vote on {bl_name}"
-msgstr ""
-
-#: ../cogs/bots_list_and_voting.py:346
-#, python-brace-format
-msgid "You might be able to vote on {bl_name}"
-msgstr ""
-
-#: ../cogs/buttons.py:44
-msgid "🔫 Bang"
-msgstr ""
-
-#: ../cogs/buttons.py:56
-msgid "🤗 Hug"
-msgstr ""
-
-#: ../cogs/buttons.py:68
-msgid "♻️ Reload"
-msgstr ""
-
-#: ../cogs/buttons.py:80
-msgid "Buy a magazine"
-msgstr ""
-
-#: ../cogs/buttons.py:92
-msgid "Buy a bullet"
-msgstr ""
-
-#: ../cogs/buttons.py:104
-msgid "🍀 Buy a clover"
-msgstr ""
-
-#: ../cogs/community.py:28
-#, python-brace-format
-msgid "{monitored_player.mention}, RPG cooldown: **{name}** expired."
-msgstr ""
-
-#: ../cogs/community.py:87
-#, python-brace-format
-msgid "Here's the invite you requested {invite}"
-msgstr ""
-
-#: ../cogs/community.py:258
-#, python-brace-format
-msgid ""
-"{rpg_role.mention}, you might want to click the reaction above/do what the "
-"bot says."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:39
-msgid "Hunting"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:71 ../cogs/ducks_hunting_commands.py:716
-msgid ""
-"The bot is still starting up, please wait a minute and retry. Ducks haven't "
-"been lost."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:93
-#, python-brace-format
-msgid ""
-"☠️ It's a little cold in there... Maybe because **you are DEAD**! Have you "
-"tried eating BRAINS? `{ctx.prefix}revive`..."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:114
-#, python-brace-format
-msgid ""
-"🚰 Come on! Your clothes are wet, at least dry them (for **{time_delta}**) "
-"or something, or buy new ones (`{ctx.prefix}shop clothes`)"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:135
-#, python-brace-format
-msgid ""
-"⛔️ Oh no! Your weapon has been confiscated. Wait for freetime (`{ctx.prefix}"
-"freetime`), or buy it back in the shop (`{ctx.prefix}shop weapon`)"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:161
-#, python-brace-format
-msgid ""
-"💥 Your weapon was sabotaged and exploded in your face. You can thank "
-"{sabotager} for this bad joke."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:181
-#, python-brace-format
-msgid ""
-"☁️ Your weapon is jammed. Reload it to clean it up ! (`{ctx.prefix}reload`)"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:206
-#, python-brace-format
-msgid ""
-"🦉 Backpack empty! Buy magazines | **Bullets**: 0/{max_bullets} | Magazines: "
-"0/{max_magazines} [**Autoreload failed**]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:226
-#, python-brace-format
-msgid ""
-"🦉 Magazine empty ! Reload or buy bullets | **Bullets**: 0/{max_bullets} | "
-"Magazines: {current_magazines}/{max_magazines}"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:248
-msgid "💥 Your weapon jammed. Reload it and consider buying grease next time."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:251
-msgid "💥 Your weapon jammed. Reload it and ponder how unlucky you are."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:288
-msgid ""
-"✨ You take the new homing bullets outside of their packaging, place them in "
-"your weapon and shoot with your eyes closed..."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:298
-msgid ""
-"... And the bullet flew straight into your face, killing you instantly. You "
-"should send your complaints to the CACAD. Your licence to kill saved your "
-"experience. [**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:306
-msgid ""
-"... And the bullet flew straight into your face, killing you instantly. You "
-"should send your complaints to the CACAD. At least, you had a ~~kill~~ "
-"suicide licence. [**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:314
-msgid ""
-"... And the bullet flew straight into your face, killing you instantly. You "
-"should send your complaints to the CACAD. [**WEAPON CONFISCATED**]"
-"[**MISSED**: -2 exp][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:405
-#, python-brace-format
-msgid ""
-"🔫 You missed the duck... And *almost* shot {player_name} in the head, "
-"missing them by a few hairs. Their orange coat saved them. [**MISSED**: -2 "
-"exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:426
-#, python-brace-format
-msgid ""
-"🔫 You took your weapon out, aimed it towards {player_name} head, but they "
-"had a pink coat just like yours. Using the power of love, you missed them on "
-"purpose, and hit the love tree 🌳. [**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:438
-#, python-brace-format
-msgid ""
-"🔫 You missed the duck... And you saw your bullet go towards {player_name} "
-"head, but they had a pink coat just like yours. Just like in the movies, by "
-"using the power of love, you made the bullet hit the love tree 🌳 instead. "
-"[**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:480
-msgid "🔫 You are now dead. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:487
-msgid "🔫 You commited suicide. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:494
-#, python-brace-format
-msgid ""
-"🔫 You took your weapon out, aiming it directly towards {player_name} head, "
-"and pulled the trigger. [**WEAPON CONFISCATED**][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:504
-msgid "🔫 You are now dead. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:511
-msgid ""
-"🔫 You commited suicide. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:518
-#, python-brace-format
-msgid ""
-"🔫 You took your weapon out, aiming it directly towards {player_name} head, "
-"and pulled the trigger. [**RED COAT**: Kept weapon][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:529
-msgid ""
-"🔫 You missed the duck... And shot yourself in the head. You died. You are "
-"legally allowed to kill ~~people~~yourself. [**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:537
-#, python-brace-format
-msgid ""
-"🔫 You missed the duck... And shot {player_name} in the head, killing them "
-"on the spot. You are legally allowed to kill people. [**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:547
-msgid ""
-"🔫 You missed the duck... And shot yourself in the head, dying instantly. "
-"[**WEAPON CONFISCATED**][**MISSED**: -2 exp][**MURDER**: -15 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:555
-#, python-brace-format
-msgid ""
-"🔫 You missed the duck... And shot {player_name} in the head, killing them "
-"on the spot. [**WEAPON CONFISCATED**][**MISSED**: -2 exp][**MURDER**: -15 "
-"exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:570
-msgid ""
-"🌲 What did you try to aim at ? I guess you shot that tree, over here. "
-"[**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:596
-msgid ""
-"🕵️ Woah there ! Calm down, there are no ducks. Your infrared detector stopped "
-"the shot."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:606
-msgid ""
-"❓️ What are you trying to kill exactly ? There are no ducks here. "
-"[**MISSED**: -2 exp]"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:633
-#, python-brace-format
-msgid ""
-"Huh... You don't have a weapon, it has been confiscated. Wait for freetime "
-"(`{ctx.prefix}freetime`), or buy it back in the shop (`{ctx.prefix}shop "
-"weapon`)"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:645
-msgid "☀️️ You unjam your weapon !"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:659
-#, python-brace-format
-msgid ""
-"🦉 You reloaded your weapon | Bullets: {current_bullets}/{max_bullets} | "
-"Magazines: {current_magazines}/{max_magazines} "
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:673
-#, python-brace-format
-msgid ""
-"🦉 You don't need to reload your weapon | **Bullets**: {current_bullets}/"
-"{max_bullets} | Magazines: {current_magazines}/{max_magazines} "
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:692
-#, python-brace-format
-msgid ""
-"🦉 You don't have any magazines. `{ctx.prefix}shop magazine` | Bullets: "
-"{current_bullets}/{max_bullets} | **Magazines**: {current_magazines}/"
-"{max_magazines} "
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:728
-#, python-brace-format
-msgid "☠️ You are a little too dead to hug, go `{ctx.prefix}revive` yourself"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:735
-msgid "tree"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:736
-msgid "❌ I have no idea what you want to hug..."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:739
-msgid "🌳 You hugged the tree... Thanks!"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:752
-#, python-brace-format
-msgid ""
-"{you_mention} hugged the whole {target_mention} gang. IT'S A GROUP HUG!!! 💯"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:783
-#, python-brace-format
-msgid ""
-"{you_mention} hugged {target_mention}. The developer of the bot is really "
-"happy that you love it."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:799
-#, python-brace-format
-msgid ""
-"{you_mention} hugged {target_mention}. They hate you even more for hugging "
-"them. Don't know why tho... Try shooting them in the face."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:809
-#, python-brace-format
-msgid ""
-"{you_mention}, you just hugged yourself. You feel a little lonely, don't you?"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:817
-#, python-brace-format
-msgid "{you_mention} hugged {target_mention}. They feel loved."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:831
-msgid "You hugged a tree, Wizzz?!"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:833
-msgid "What are you trying to hug, exactly? A tree?"
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:852
-msgid "You are already alive and well."
-msgstr ""
-
-#: ../cogs/ducks_hunting_commands.py:865
-#, python-brace-format
-msgid "You eat {brains} 🧠 and regain consciousness."
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:37
-msgid "Admin: Spawning"
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:198
-#, python-brace-format
-msgid ""
-"{ducks_spawned_count} ducks are on the channel, {ducks_left} ducks left to "
-"spawn today."
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:206
-#, python-brace-format
-msgid ""
-"{ducks_spawned_count} ducks are on the channel, {ducks_day} ducks left to "
-"spawn during the day and {ducks_night} during the night."
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:215
-msgid "Here's the list of ducks spawned :"
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:229
-#, python-brace-format
-msgid ""
-"{duck.category} ({duck.lives_left}/{duck_lives} lives), spawned {time_delta}."
-msgstr ""
-
-#: ../cogs/ducks_spawning_commands.py:254
-#, python-brace-format
-msgid "{ducks_spawned_count} ducks removed."
-msgstr ""
-
-#: ../cogs/emergencies.py:24
-msgid "Support team: emergencies"
-msgstr ""
-
-#: ../cogs/error_handling.py:52
-#, python-brace-format
-msgid ""
-"There was an error converting one of your arguments with {exception."
-"converter}. The correct syntax would be `{command_invoke_help}`. The "
-"converter returned the following error: {original}"
-msgstr ""
-
-#: ../cogs/error_handling.py:61
-#, python-brace-format
-msgid ""
-"This command is missing an argument. The correct syntax would be "
-"`{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:67
-#, python-brace-format
-msgid ""
-"Too many quotes were provided in your message: don't forget to escape your "
-"quotes like this `\\{exception.quote}`. The correct syntax for the command "
-"is `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:75
-#, python-brace-format
-msgid ""
-"A space was expected after a closing quote, but I found {exception.char}. "
-"Please check that you are using the correct syntax: `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:82
-#, python-brace-format
-msgid ""
-"A closing quote was expected, but wasn't found. Don't forget to close your "
-"quotes with `{exception.close_quote}` at the end of your argument. Please "
-"check that you are using the correct syntax: `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:90
-#, python-brace-format
-msgid ""
-"Too many arguments were passed in this command. Please check that you are "
-"using the correct syntax: `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:96
-#, python-brace-format
-msgid ""
-"The way you are invoking this command is confusing me. The correct syntax "
-"would be `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:103
-#, python-brace-format
-msgid ""
-"An argument passed was incorrect. `{exception}`. Please check that you are "
-"using the correct syntax: `{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:110
-#, python-brace-format
-msgid ""
-"{exception} Please check that you are using the correct syntax: "
-"`{command_invoke_help}`."
-msgstr ""
-
-#: ../cogs/error_handling.py:126
-msgid "This command can only be used in a private message."
-msgstr ""
-
-#: ../cogs/error_handling.py:128
-msgid "This command cannot be used in a private message."
-msgstr ""
-
-#: ../cogs/error_handling.py:131
-#, python-brace-format
-msgid ""
-"Multiple errors were encountered when running your command: {exception."
-"errors}"
-msgstr ""
-
-#: ../cogs/error_handling.py:135
-msgid "You need to be the owner of the bot to run that."
-msgstr ""
-
-#: ../cogs/error_handling.py:151
-msgid "You need to be in a NSFW channel to run that."
-msgstr ""
-
-#: ../cogs/error_handling.py:158
-#, python-brace-format
-msgid ""
-"You need to be in the {correct_guild.name} server (`{exception."
-"must_be_in_guild_id}`)."
-msgstr ""
-
-#: ../cogs/error_handling.py:164
-#, python-brace-format
-msgid "You need to be in a server with ID {exception.must_be_in_guild_id}."
-msgstr ""
-
-#: ../cogs/error_handling.py:173
-#, python-brace-format
-msgid ""
-"You need to be in the {correct_channel.name} channel (`{exception."
-"must_be_in_channel_id}`)."
-msgstr ""
-
-#: ../cogs/error_handling.py:179
-#, python-brace-format
-msgid "You need to be in a channel with ID {exception.must_be_in_channel_id}."
-msgstr ""
-
-#: ../cogs/error_handling.py:185
-#, python-brace-format
-msgid ""
-"You don't have enough experience to enjoy this item. You'd need at least "
-"{exception.needed} exp, but you only have {exception.having}."
-msgstr ""
-
-#: ../cogs/error_handling.py:191
-#, python-brace-format
-msgid ""
-"Your access level is too low : you have an access level of {exception."
-"current_access.name}, and you need at least {exception.required_access.name}."
-msgstr ""
-
-#: ../cogs/error_handling.py:200
-msgid ""
-"The game isn't running on this channel. Admins can disable this message by "
-"running `dh!settings channel_disabled_message False`, or can enable the "
-"channel with `dh!settings enabled True`."
-msgstr ""
-
-#: ../cogs/error_handling.py:213
-msgid ""
-"Landmines commands cannot be ran on this channel. Admins can disable this "
-"message by running `dh!settings channel_disabled_message False`, or can "
-"enable the channel with `dh!settings landmines_commands_enabled True`."
-msgstr ""
-
-#: ../cogs/error_handling.py:225
-#, python-brace-format
-msgid "Check error running this command: {err_data}"
-msgstr ""
-
-#: ../cogs/error_handling.py:237
-msgid "The provided command was not found."
-msgstr ""
-
-#: ../cogs/error_handling.py:239
-msgid "That command has been disabled."
-msgstr ""
-
-#: ../cogs/error_handling.py:242
-msgid ""
-"There was an error running the specified command. Contact the bot admins."
-msgstr ""
-
-#: ../cogs/error_handling.py:263
-#, python-brace-format
-msgid "This command is overused. Please try again {some_time}."
-msgstr ""
-
-#: ../cogs/error_handling.py:283
-msgid ""
-"This should not have happened. A command raised an error that does not comes "
-"from CommandError. Please inform the owner."
-msgstr ""
-
-#: ../cogs/error_handling.py:295
-#, python-brace-format
-msgid ""
-"You are above the limits of DuckHunt database. Try to reduce your "
-"expectations. Database message: `{exception}`"
-msgstr ""
-
-#: ../cogs/error_handling.py:302
-#, python-brace-format
-msgid "Missing permissions, please check I can embed links here. `{exception}`"
-msgstr ""
-
-#: ../cogs/error_handling.py:307
-msgid "Missing permissions, please check I can add reactions here."
-msgstr ""
-
-#: ../cogs/error_handling.py:312
-msgid ""
-"This should not have happened. A command raised an error that does not come "
-"from CommandError, and isn't handled by our error handler. Please inform the "
-"owner."
-msgstr ""
-
-#: ../cogs/help_command.py:43
-msgid "DuckHunt help"
-msgstr ""
-
-#: ../cogs/help_command.py:48
-msgid ""
-"**Welcome to DuckHunt**\n"
-"\n"
-"This is a help command designed to let you find all the commands in the "
-"bot.\n"
-"However, it's *not* the best way to get started with it. I suggest reading "
-"the wiki instead, here's [a link](https://duckhunt.me/docs).\n"
-"If you have questions, you can DM the bot, or join the [support server]"
-"(https://duckhunt.me/support).\n"
-"Thanks for playing."
-msgstr ""
-
-#: ../cogs/help_command.py:58 ../cogs/help_command.py:98
-#: ../cogs/help_command.py:139 ../cogs/help_command.py:164
-#, python-brace-format
-msgid "Use {prefix}{help} [command] for more info on a command."
-msgstr ""
-
-#: ../cogs/help_command.py:76 ../cogs/help_command.py:116
-#: ../cogs/help_command.py:151
-#, python-brace-format
-msgid "{cog} help"
-msgstr ""
-
-#: ../cogs/help_command.py:389
-msgid "... More available online"
-msgstr ""
-
-#: ../cogs/inventory_commands.py:21
-msgid "Inventory"
-msgstr ""
-
-#: ../cogs/inventory_commands.py:47
-msgid "Your inventory"
-msgstr ""
-
-#: ../cogs/inventory_commands.py:63 ../utils/inventory_items.py:192
-msgid "A lot of air and a starved mosquito."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:67
-#, python-brace-format
-msgid "`{prefix}inv use shortcode` to use an item"
-msgstr ""
-
-#: ../cogs/inventory_commands.py:91 ../cogs/inventory_commands.py:122
-msgid "❌ Unknown item."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:96
-#, python-brace-format
-msgid "👌 Item has been given to {target.name}."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:108
-msgid "❌ Items usage is disabled on this channel."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:114
-msgid "❌ The number of items to use must be a number greater or equal to 1."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:128
-msgid "❌ You can't use this item that many times."
-msgstr ""
-
-#: ../cogs/inventory_commands.py:131
-msgid "❌ You don't have that item."
-msgstr ""
-
-#: ../cogs/landmines.py:23
-msgid "Landmines"
-msgstr ""
-
-#: ../cogs/landmines.py:136
-#, python-brace-format
-msgid ""
-"💥 You stepped on a `{landmine.word}` landmine placed {td} ago by "
-"<@{placed_by_member.user_id}>. It exploded, taking away **{explosion_value} "
-"points** from your account.\n"
-"\n"
-"<@{placed_by_member.user_id}> message:\n"
-"{message_text}"
-msgstr ""
-
-#: ../cogs/landmines.py:151
-#, python-brace-format
-msgid ""
-"💥 You stepped on a `{landmine.word}` landmine placed {td} ago by "
-"<@{placed_by_member.user_id}>. It exploded, taking away **{explosion_value} "
-"points** from your account.\n"
-"\n"
-msgstr ""
-
-#: ../cogs/landmines.py:217
-msgid "They can't play the game :("
-msgstr ""
-
-#: ../cogs/landmines.py:222
-#, python-brace-format
-msgid "{target.name} event statistics"
-msgstr ""
-
-#: ../cogs/landmines.py:226
-msgid ""
-"The most important currency in the game are the points, which are used in "
-"the shop to buy stuff. The available points show how many ponts you have and "
-"how many you acquired in total.\n"
-"You can get points by sending (long) messages. Some shop items may help you "
-"get more. Be careful not to spam, server rules **still apply** during the "
-"event. At the end of the game, the player having the greater amount of "
-"points will win."
-msgstr ""
-
-#: ../cogs/landmines.py:235
-msgid "Available"
-msgstr ""
-
-#: ../cogs/landmines.py:236
-#, python-brace-format
-msgid "{db_target.points_current} points"
-msgstr ""
-
-#: ../cogs/landmines.py:241
-msgid "Messages sent"
-msgstr ""
-
-#: ../cogs/landmines.py:243
-#, python-brace-format
-msgid "{db_target.messages_sent} ({db_target.words_sent} words)"
-msgstr ""
-
-#: ../cogs/landmines.py:251
-msgid "Points won by landmines"
-msgstr ""
-
-#: ../cogs/landmines.py:252
-#, python-brace-format
-msgid "{db_target.points_won} points"
-msgstr ""
-
-#: ../cogs/landmines.py:258
-msgid "Points recovered by defusing landmines"
-msgstr ""
-
-#: ../cogs/landmines.py:259
-#, python-brace-format
-msgid "{db_target.points_recovered} points"
-msgstr ""
-
-#: ../cogs/landmines.py:265
-msgid "Points acquired by talking"
-msgstr ""
-
-#: ../cogs/landmines.py:266
-#, python-brace-format
-msgid "{db_target.points_acquired} points"
-msgstr ""
-
-#: ../cogs/landmines.py:272
-msgid "Points exploded by stepping on mines"
-msgstr ""
-
-#: ../cogs/landmines.py:273
-#, python-brace-format
-msgid "{db_target.points_exploded} points"
-msgstr ""
-
-#: ../cogs/landmines.py:279
-msgid "Points spent in the shop"
-msgstr ""
-
-#: ../cogs/landmines.py:280
-#, python-brace-format
-msgid "{db_target.points_spent} points"
-msgstr ""
-
-#: ../cogs/landmines.py:286
-msgid ""
-"For more information on how to place a mine, run the `dh!lm landmines` "
-"command."
-msgstr ""
-
-#: ../cogs/landmines.py:306
-#, python-brace-format
-msgid ""
-"To place a landmine, send a DM to the bot with the following command: ```\n"
-"dh!landmine place {ctx.guild.id} your_mine_value your_mine_word "
-"a_message_to_send_when_the_mine_explodes\n"
-"```\n"
-"The value must be at least 50 points, and a word must be at least 3 "
-"characters long."
-msgstr ""
-
-#: ../cogs/landmines.py:344
-msgid ""
-"❌ On what server do you want to place this landmine ? You need to add the "
-"Guild ID at the start of your command. See `dh!landmines landmine_how_to`"
-msgstr ""
-
-#: ../cogs/landmines.py:352
-msgid "❌ You aren't in that guild."
-msgstr ""
-
-#: ../cogs/landmines.py:356
-msgid "❌ A landmine must have a value higher than 50."
-msgstr ""
-
-#: ../cogs/landmines.py:362
-msgid "❌ The message left on the landmine must be less than 1500 characters."
-msgstr ""
-
-#: ../cogs/landmines.py:369
-msgid "❌ The word must only contain letters."
-msgstr ""
-
-#: ../cogs/landmines.py:387
-#, python-brace-format
-msgid ""
-"❌ This word is currently protected by {user}, you can't place a mine on it "
-"— {protect.message}."
-msgstr ""
-
-#: ../cogs/landmines.py:396
-#, python-brace-format
-msgid ""
-"❌ This word is currently protected by {user}, you can't place a mine on it."
-msgstr ""
-
-#: ../cogs/landmines.py:412
-#, python-brace-format
-msgid ""
-"❌ You don't have {value} points, you can't buy a landmine as powerful as "
-"this."
-msgstr ""
-
-#: ../cogs/landmines.py:431
-#, python-brace-format
-msgid ""
-"💣️ You placed a landmine on `{word}` that can give you at most `{base_value}"
-"` points."
-msgstr ""
-
-#: ../cogs/landmines.py:456
-msgid "❌ Please give one valid words to protect."
-msgstr ""
-
-#: ../cogs/landmines.py:473
-#, python-brace-format
-msgid "❌ This word is already protected by {user}."
-msgstr ""
-
-#: ../cogs/landmines.py:484
-msgid ""
-"❌ You don't have 500 points, so you can't buy a shield to protect a word."
-msgstr ""
-
-#: ../cogs/landmines.py:501
-#, python-brace-format
-msgid "You placed a shield on `{word}` for 500 points."
-msgstr ""
-
-#: ../cogs/landmines.py:527
-#, python-brace-format
-msgid ""
-"- <@{placed_by_member.user_id}> mine for {value} points (placed {td} ago)"
-msgstr ""
-
-#: ../cogs/landmines.py:539
-#, python-brace-format
-msgid "You defused the following landmine for a value of {got_points} points."
-msgid_plural ""
-"You defused {n} landmines placed on that word, for a total value of "
-"{got_points} points."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../cogs/landmines.py:549
-msgid "There were no active landmines on that word to be defused."
-msgstr ""
-
-#: ../cogs/landmines.py:573
-msgid "❌ Please give (as much) valid words as you want to the defuse kit."
-msgstr ""
-
-#: ../cogs/landmines.py:585
-msgid "❌ You don't have 30 points, so you can't buy a defuse kit."
-msgstr ""
-
-#: ../cogs/landmines.py:614
-#, python-brace-format
-msgid ""
-"💰️ You used the defuse kit on `{landmine.word}`, and defused "
-"<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a "
-"`{landmine.value}` points value.You got {got_points} points, congratulations."
-msgstr ""
-
-#: ../cogs/landmines.py:627
-msgid ""
-"💸️ You used the defuse kit on `{landmine.word}`, and defused "
-"<@{placed_by_member.user_id}> landmine (placed {td} ago), that has a "
-"`{landmine.value}` points value.You've lost {-got_points} points, because "
-"the value of the landmine was lower than the defuse kit price. Sorry!"
-msgstr ""
-
-#: ../cogs/landmines.py:648
-#, python-brace-format
-msgid ""
-"♻️️ You didn't use the defuse kit, and sold it back to the shop. You are sure "
-"that there isn't any mine on any of those words: \n"
-"```\n"
-"{words}\n"
-"```"
-msgstr ""
-
-#: ../cogs/landmines.py:674
-msgid "Landmines statistics"
-msgstr ""
-
-#: ../cogs/landmines.py:707
-msgid "Players tracked"
-msgstr ""
-
-#: ../cogs/landmines.py:709
-msgid "Mines count"
-msgstr ""
-
-#: ../cogs/landmines.py:711
-#, python-brace-format
-msgid "{current_mines_count} mines placed, {total_mines_count} created"
-msgstr ""
-
-#: ../cogs/landmines.py:721
-msgid "Biggest active mine"
-msgstr ""
-
-#: ../cogs/landmines.py:723
-#, python-brace-format
-msgid ""
-"Valued at `{biggest_mine.value} ({letters} letters)`, placed by <@{user}>"
-msgstr ""
-
-#: ../cogs/landmines.py:731
-msgid "Players in the negative"
-msgstr ""
-
-#: ../cogs/landmines.py:735
-msgid "Event scoreboard"
-msgstr ""
-
-#: ../cogs/landmines.py:749
-#, python-brace-format
-msgid "{points} points"
-msgstr ""
-
-#: ../cogs/monitoring.py:68
-msgid "Support team: monitoring"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:20
-#: ../cogs/statistics_experience_commands.py:119
-msgid "Prestige"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:46
-msgid "Prestige Information"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:50
-msgid ""
-"Prestige is a way for you to restart the DuckHunt adventure, resetting your "
-"account (experience, statistics, ...)\n"
-"In exchange for the reset, you'll get new items to help you progress "
-"faster.\n"
-"\n"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:56
-#, python-brace-format
-msgid ""
-"Prestige will be unlocked when you reach the maximum level. You are at "
-"{pct}% there (you need {missing_exp} more experience)."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:64
-#, python-brace-format
-msgid ""
-"Prestige is available for you now ! Go ahead and use `{ctx.prefix}prestige "
-"confirm`. By using it now, you'll keep {kept_exp} exp."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:73
-msgid "Prestige daily bonus"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:75
-#, python-brace-format
-msgid ""
-"You can get around {experience} experience every day by using the daily "
-"command."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:82
-msgid "✨ Current prestige level ✨️"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:83
-#, python-brace-format
-msgid "You have reached level {level}"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:90
-msgid ""
-"**Remember**, using prestige means losing your statistics and most of your "
-"experience. However, you'll get the following items to help you"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:97
-msgid "Level 1"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:98
-msgid "**Unbreakable sunglasses**: Never buy sunglasses again"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:101
-msgid "Level 2"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:102
-msgid "**Coat colour**: Choose the colour of your coat"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:105
-msgid "Level 3"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:106
-msgid ""
-"**More experience**: Chance to get more experience equal to your prestige "
-"level for every natural spawn killed"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:109
-msgid "Level 4"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:109
-msgid "**Icelandic water**: Wet others for longer"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:111
-msgid "Level 5"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:111
-msgid "**Untearable coat**: Buy it for life"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:113
-msgid "Level 6"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:115
-msgid "**Military grade silencer**: Better silencers that last twice as long"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:119
-msgid "Level 7"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:120
-msgid "**Permanent licence to kill**: Secret DuckHunt service"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:123
-msgid "Level 8"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:124
-msgid "**Bigger ammo pack**: Load twice as many bullets in your gun"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:127
-msgid "Level 9"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:127
-msgid "**???**: Suggestions are welcome"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:151
-#, python-brace-format
-msgid ""
-"❌ You haven't unlocked prestige yet. See `{ctx.prefix}prestige info` to "
-"learn more."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:162
-#, python-brace-format
-msgid "Prestige {old_prestige} -> {new_prestige}"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:171
-#, python-format, python-brace-format
-msgid "You used prestige after reaching {pct}% of the required threshold."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:175
-msgid "✨ New run"
-msgstr ""
-
-#: ../cogs/prestige_commands.py:177
-#, python-brace-format
-msgid "You'll restart the game with {kept_exp} experience."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:199
-#, python-brace-format
-msgid ""
-"❌ Your prestige level is not high enough yet. See `{ctx.prefix}prestige "
-"info` to learn more."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:207
-msgid "❌ You already claimed your dailies today. Try again tomorrow."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:213
-msgid ""
-"❌ The daily command was disabled. You can now get bonus experience for "
-"every duck killed."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:218
-msgid ""
-"❌ The daily command will be disabled in 2024. You can now get bonus "
-"experience when killing ducks."
-msgstr ""
-
-#: ../cogs/prestige_commands.py:253
-#, python-brace-format
-msgid "💰️ You took {exp} experience out of the prestige bank. Come back soon!"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:200
-msgid "Support team: private messages"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:295
-msgid "DM Timed Out"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:297
-msgid ""
-"Tickets expire after 24 hours of inactivity.\n"
-"Got a question? Ask it here or in [the support server](https://duckhunt.me/"
-"support).\n"
-"Thank you for using the DuckHunt ticket system!"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:304
-#: ../cogs/private_messages_support.py:786
-msgid "Support server"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:306
-#: ../cogs/private_messages_support.py:788
-msgid ""
-"For all your questions, there is a support server. Click [here](https://"
-"duckhunt.me/support) to join."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:551
-msgid ""
-"DMing any message to the bot will open a ticket.\n"
-"You have a question? [Ask it](https://dontasktoask.com) to our human "
-"volunteers.\n"
-"You opened the ticket by mistake? Type `close` (*once, no prefix needed*) "
-"and we, human volunteers will close it."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:558
-msgid "Support tickets are automatically deleted after 24 hours of inactivity"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:604
-msgid "Attachments persistence"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:606
-msgid ""
-"Images and other attached data to the message will get deleted once your "
-"ticket is closed. Make sure to save them beforehand if you wish."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:631
-msgid "This is not how you invite DuckHunt."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:634
-msgid ""
-"To invite DuckHunt, you need :\n"
-"- To be a server Administrator.\n"
-"- To click on the [following link](https://duckhunt.me/invite)\n"
-"More info on [this guide](https://duckhunt.me/docs/bot-administration/admin-"
-"quickstart). If you need more help, you can ask here and we'll get back to "
-"you."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:641
-msgid "This is an automatic message."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:775
-msgid "DM Closed"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:777
-msgid ""
-"Your support ticket was closed and the history deleted. Thanks for using "
-"DuckHunt DM support. Keep in mind, sending another message here will open a "
-"new ticket!\n"
-"In the meantime, here's a nice duck picture for you to look at !"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:887
-#, python-brace-format
-msgid "❌ Can't send a message to this user: {e}."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:890 ../cogs/tags.py:196
-msgid "❌ There is no tag with that name."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:920
-msgid "Language change offer"
-msgstr ""
-
-#: ../cogs/private_messages_support.py:924
-#, python-brace-format
-msgid ""
-"DuckHunt support suggests you change your personal language from "
-"{current_language} to {suggested_language}. This will translate all the "
-"messages you get in private message from DuckHunt to {suggested_language}."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:938
-msgid ""
-"Press ✅ to accept the change, or do nothing to reject. Use the [dh!settings "
-"my_lang language_code] command in a game channel to edit later."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:970
-msgid "Your language preference wasn't changed."
-msgstr ""
-
-#: ../cogs/private_messages_support.py:982
-#, python-brace-format
-msgid "Your preferred language is now {new_language}."
-msgstr ""
-
-#: ../cogs/random_ducks.py:13
-msgid "Images"
-msgstr ""
-
-#: ../cogs/random_ducks.py:31
-msgid "That artist is not known. Choose either Calgeka or Globloxmen."
-msgstr ""
-
-#: ../cogs/settings_commands.py:37
-msgid "Admin: Settings"
-msgstr ""
-
-#: ../cogs/settings_commands.py:50
-msgid "You can view the channel settings here: "
-msgstr ""
-
-#: ../cogs/settings_commands.py:106
-msgid "Defaults settings have been restored."
-msgstr ""
-
-#: ../cogs/settings_commands.py:153
-msgid "DHV3-Like settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:207
-msgid "Casual mode settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:256
-msgid "Hardcore mode settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:291
-msgid "👻 Haunted House settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:317
-msgid "🤖 Robot fest settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:343
-msgid "🐙 Hydra settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:385
-msgid "☢ Nuclear radiation settings have been applied to this channel 🍀."
-msgstr ""
-
-#: ../cogs/settings_commands.py:414
-msgid "🦘 Australia settings have been applied to this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:440
-msgid "There will be very big ducks on this channel."
-msgstr ""
-
-#: ../cogs/settings_commands.py:465
-msgid "Your math test will start soon."
 msgstr ""
 
 #: ../cogs/settings_commands.py:490
@@ -2514,46 +1980,79 @@ msgid ""
 "You can call me with any of the global prefixes : {global_prefixes_list}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:540 ../cogs/settings_commands.py:1807
+#: ../cogs/settings_commands.py:515
+msgid ""
+"Change/view the server language.\n"
+"\n"
+"Specify the server language as a 2/5 letters code. For example, if you live "
+"in France, you'd use fr or fr_FR.\n"
+"In Québec, you could use fr_CA."
+msgstr ""
+
+#: ../cogs/settings_commands.py:541 ../cogs/settings_commands.py:1808
 #, python-brace-format
 msgid ""
 "❌ Unknown locale. If you wish to go back to the default, english language, "
 "use `{ctx.prefix}{ctx.command.qualified_name} en`"
 msgstr ""
 
-#: ../cogs/settings_commands.py:554
+#: ../cogs/settings_commands.py:555
 #, python-brace-format
 msgid "This server language is set to `{language}` [{language_name}]."
 msgstr ""
 
-#: ../cogs/settings_commands.py:565 ../cogs/settings_commands.py:1835
+#: ../cogs/settings_commands.py:566 ../cogs/settings_commands.py:1836
 msgid "There is no specific language set for this guild."
 msgstr ""
 
-#: ../cogs/settings_commands.py:586
+#: ../cogs/settings_commands.py:574
+msgid ""
+"Specify whether the bot should use webhooks to communicate in this channel.\n"
+"\n"
+"Webhooks allow for custom avatars and usernames. However, there is a Discord "
+"limit of 10 webhooks per channel."
+msgstr ""
+
+#: ../cogs/settings_commands.py:587
 msgid "Webhooks are used in this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:588
+#: ../cogs/settings_commands.py:589
 msgid "Webhooks are not used in this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:608
+#: ../cogs/settings_commands.py:595
+msgid ""
+"This controls if hunters can use special items they earned somewhere else on "
+"this channel...\n"
+"\n"
+"For example, this will allow/deny use of the \"box of foie gras\" dropped by "
+"the boss on the Official Support\n"
+"Server."
+msgstr ""
+
+#: ../cogs/settings_commands.py:609
 msgid "Global items can be used in this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:610
+#: ../cogs/settings_commands.py:611
 msgid "Global items can't be used in this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:625
+#: ../cogs/settings_commands.py:617
+msgid ""
+"Add a new webhook to the channel, to get better rate limits handling. "
+"Remember the 10 webhooks/channel limit."
+msgstr ""
+
+#: ../cogs/settings_commands.py:626
 #, python-brace-format
 msgid ""
 "Webhooks are not used in this channel. Please enable them first. You can use "
 "`{command}` to do it."
 msgstr ""
 
-#: ../cogs/settings_commands.py:639
+#: ../cogs/settings_commands.py:640
 #, python-brace-format
 msgid ""
 "Your webhook was created. The bot now uses {webhooks_count} webhook to spawn "
@@ -2564,149 +2063,211 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../cogs/settings_commands.py:648
+#: ../cogs/settings_commands.py:649
 msgid "I couldn't create a webhook. Double-check my permissions and try again."
 msgstr ""
 
-#: ../cogs/settings_commands.py:667
+#: ../cogs/settings_commands.py:657
+msgid "Allow ducks to use emojis when they spawn."
+msgstr ""
+
+#: ../cogs/settings_commands.py:668
 msgid "That channel uses emojis to spawn ducks."
 msgstr ""
 
-#: ../cogs/settings_commands.py:671
+#: ../cogs/settings_commands.py:672
 msgid ""
 "That channel uses pure-text ducks. How does it feels to live in the IRC "
 "world ?"
 msgstr ""
 
-#: ../cogs/settings_commands.py:690
+#: ../cogs/settings_commands.py:679
+msgid "Allow ducks to spawn."
+msgstr ""
+
+#: ../cogs/settings_commands.py:691
 #, python-brace-format
 msgid "Ducks will spawn on {channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:695
+#: ../cogs/settings_commands.py:696
 #, python-brace-format
 msgid "Ducks won't spawn on {channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:723
-#, python-format, python-brace-format
+#: ../cogs/settings_commands.py:711
+msgid ""
+"Change the tax taken from users when they *send* some experience to another "
+"player."
+msgstr ""
+
+#: ../cogs/settings_commands.py:724
+#, python-brace-format
 msgid ""
 "On {channel.mention}, players will pay {tax}% of tax to the bot when they "
 "share some experience."
 msgstr ""
 
-#: ../cogs/settings_commands.py:731
+#: ../cogs/settings_commands.py:732
 #, python-brace-format
 msgid ""
 "Players won't have to pay any tax when sending experience to others in "
 "{channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:753
+#: ../cogs/settings_commands.py:741
+msgid ""
+"Control if users might be pinged when they get killed. It's recommanded to "
+"set this to False on big servers."
+msgstr ""
+
+#: ../cogs/settings_commands.py:754
 #, python-brace-format
 msgid "On {channel.mention}, players will be mentionned when they get killed."
 msgstr ""
 
-#: ../cogs/settings_commands.py:760
+#: ../cogs/settings_commands.py:761
 #, python-brace-format
 msgid "Players won't get mentions when they get killed in {channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:782
+#: ../cogs/settings_commands.py:770
+msgid ""
+"When hurting super ducks and the like, show how many lives the ducks have "
+"left."
+msgstr ""
+
+#: ../cogs/settings_commands.py:783
 #, python-brace-format
 msgid "On {channel.mention}, players will see the lives count of super ducks."
 msgstr ""
 
-#: ../cogs/settings_commands.py:789
+#: ../cogs/settings_commands.py:790
 #, python-brace-format
 msgid "Players won't see lives of super ducks on {channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:811
-#, python-format, python-brace-format
+#: ../cogs/settings_commands.py:799
+msgid ""
+"Set how likely it is that a hunter will kill someone when missing a shot."
+msgstr ""
+
+#: ../cogs/settings_commands.py:812
+#, python-brace-format
 msgid ""
 "On {channel.mention}, players will kill people {pct}% of the time when "
 "missing a shot."
 msgstr ""
 
-#: ../cogs/settings_commands.py:819
+#: ../cogs/settings_commands.py:820
 #, python-brace-format
 msgid ""
 "Players won't kill people randomly when missing shots on {channel.mention}. "
 "They can still kill people voluntarily."
 msgstr ""
 
-#: ../cogs/settings_commands.py:843
-#, python-format, python-brace-format
+#: ../cogs/settings_commands.py:830
+msgid ""
+"Set how likely it is that a hunter will frighten a duck when shooting.\n"
+"Remember, the silencer sets this to 0% for a hunter."
+msgstr ""
+
+#: ../cogs/settings_commands.py:844
+#, python-brace-format
 msgid ""
 "On {channel.mention}, players will frighten ducks {pct}% of the time when "
 "shooting."
 msgstr ""
 
-#: ../cogs/settings_commands.py:851
+#: ../cogs/settings_commands.py:852
 #, python-brace-format
 msgid ""
-"Players won't frighten ducks, making the silencer useless on {channel."
-"mention}."
+"Players won't frighten ducks, making the silencer useless on "
+"{channel.mention}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:870
+#: ../cogs/settings_commands.py:861
+msgid ""
+"Set the minimum experience a clover will give. Might be negative for "
+"funsies :)"
+msgstr ""
+
+#: ../cogs/settings_commands.py:871
 msgid ""
 "⚠️ In some cases, users may get NEGATIVE experience when killing ducks with "
 "that low of a experience."
 msgstr ""
 
-#: ../cogs/settings_commands.py:877
+#: ../cogs/settings_commands.py:878
 msgid ""
 "❌️ You need to provide a lower value than the one set in "
 "`clover_max_experience` !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:888
+#: ../cogs/settings_commands.py:889
 #, python-brace-format
 msgid ""
 "On {channel.mention}, when a hunter buys a clover, the minimum experience "
 "given per duck kill will be of {value}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:908
+#: ../cogs/settings_commands.py:899
+msgid ""
+"Set the maximum experience a clover will give. Might be negative for "
+"funsies :)"
+msgstr ""
+
+#: ../cogs/settings_commands.py:909
 msgid ""
 "❌️ You need to provide a higher value than the one set in "
 "`clover_min_experience` !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:919
+#: ../cogs/settings_commands.py:920
 #, python-brace-format
 msgid ""
 "On {channel.mention}, when a hunter buy a clover, the maximum experience "
 "given per duck kill will be of {value}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:939 ../cogs/settings_commands.py:968
+#: ../cogs/settings_commands.py:930
+msgid "Set the normal amount of experience a duck will give when killed."
+msgstr ""
+
+#: ../cogs/settings_commands.py:940 ../cogs/settings_commands.py:969
 msgid ""
 "⚠️ Giving negative experience when hunter kills ducks might be a bad idea."
 msgstr ""
 
-#: ../cogs/settings_commands.py:948
+#: ../cogs/settings_commands.py:949
 #, python-brace-format
 msgid ""
 "On {channel.mention}, when a hunter kills a duck, the experience given will "
 "be of {value}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:977
+#: ../cogs/settings_commands.py:959
+msgid ""
+"Set the additional amount of experience given for every life of a super duck."
+msgstr ""
+
+#: ../cogs/settings_commands.py:978
 #, python-brace-format
 msgid ""
 "On {channel.mention}, when a hunter kills a super-duck, the experience given "
 "for every life the duck has will be of {value}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1001
+#: ../cogs/settings_commands.py:989
+msgid "Set the amount of ducks that will spawn every day"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1002
 #, python-brace-format
 msgid "❌️ To disable a channel, use `{prefix}settings enabled False`."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1011
+#: ../cogs/settings_commands.py:1012
 #, python-brace-format
 msgid ""
 "⚠️️ You should not set that higher than {maximum_value}, however, you have the "
@@ -2716,11 +2277,11 @@ msgid ""
 "on the channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1020
+#: ../cogs/settings_commands.py:1021
 msgid "🛑 Operation cancelled."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1027
+#: ../cogs/settings_commands.py:1028
 #, python-brace-format
 msgid ""
 "⚠️️ You should not set that higher than {maximum_value}, however, this is a "
@@ -2730,7 +2291,7 @@ msgid ""
 "channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1038
+#: ../cogs/settings_commands.py:1039
 #, python-brace-format
 msgid ""
 "⚠️️ You cannot set that higher than {maximum_value}. The number of ducks per "
@@ -2739,77 +2300,108 @@ msgid ""
 "donating to support me : {donor_url}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1053
+#: ../cogs/settings_commands.py:1054
 #, python-brace-format
 msgid "On {channel.mention}, {value} ducks will spawn every day."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1074
+#: ../cogs/settings_commands.py:1064
+msgid ""
+"Set a duck probability to spawn to a certain weight. The higher the weight, "
+"the more probability for it to spawn."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1075
 #, python-brace-format
 msgid ""
 "❌ I don't know what type of duck you are talking about. Choose one in "
 "{allowed_ducks_types}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1088
+#: ../cogs/settings_commands.py:1089
 msgid "❌ You cannot set a negative weight."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1098
+#: ../cogs/settings_commands.py:1099
 #, python-brace-format
 msgid "🦆 Weight for the {duck_type} is set to {value} in {channel.mention}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1119
+#: ../cogs/settings_commands.py:1110
+msgid "Set for how many seconds a duck will stay on the channel before leaving"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1120
 msgid "❌️ Ducks need to settle for a while in the pond before leaving."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1127
+#: ../cogs/settings_commands.py:1128
 msgid "❌️ Ducks will get bored long before that."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1137
+#: ../cogs/settings_commands.py:1138
 #, python-brace-format
 msgid "On {channel.mention}, ducks will stay for {value} seconds."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1159 ../cogs/settings_commands.py:1198
+#: ../cogs/settings_commands.py:1150
+msgid "Set the minimum lives of a super duck"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1160 ../cogs/settings_commands.py:1199
 msgid "❌️ Super ducks will live !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1167
+#: ../cogs/settings_commands.py:1168
 msgid ""
 "❌️ You need to provide a lower value than the one set in "
 "`super_ducks_max_life` !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1178
+#: ../cogs/settings_commands.py:1179
 #, python-brace-format
 msgid "On {channel.mention}, super ducks will get a minimum of {value} lives."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1206
+#: ../cogs/settings_commands.py:1189
+msgid "Set the maximum lives of a super duck"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1207
 msgid ""
 "❌️ You need to provide a higher value than the one set in "
 "`super_ducks_min_life` !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1217
+#: ../cogs/settings_commands.py:1218
 #, python-brace-format
 msgid "On {channel.mention}, super ducks will get a maximum of {value} lives."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1240
+#: ../cogs/settings_commands.py:1228
+msgid "Avoid references to triggering actions/words."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1241
 #, python-brace-format
 msgid "On {channel.mention}, anti-trigger wording is enabled."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1247
+#: ../cogs/settings_commands.py:1248
 #, python-brace-format
 msgid "On {channel.mention}, anti-trigger wording is disabled."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1278
+#: ../cogs/settings_commands.py:1259
+msgid ""
+"Set the night time. Only some exclusive ducks spawn during the night.\n"
+"\n"
+"Times are specified in UTC. The bot does *not* honor daylight savings time "
+"(DST). You might need to edit this\n"
+"setting twice a year if you care about DST"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1279
 #, python-brace-format
 msgid ""
 "❌ I'm sorry, I couldn't understand the time you entered for night_start. "
@@ -2817,7 +2409,7 @@ msgid ""
 "`{time_example}`)"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1297
+#: ../cogs/settings_commands.py:1298
 #, python-brace-format
 msgid ""
 "❌ I'm sorry, I couldn't understand the time you entered for night_end. I'm "
@@ -2825,184 +2417,271 @@ msgid ""
 "`{time_example}`)"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1331
+#: ../cogs/settings_commands.py:1332
 #, python-brace-format
 msgid ""
 "On {channel.mention}, it's currently daytime. The day will last forever."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1338
+#: ../cogs/settings_commands.py:1339
 #, python-brace-format
 msgid ""
 "On {channel.mention}, it's currently daytime, and night will fall "
 "{time_left_sun_td}. Night will last for {duration_of_night_td}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1348
+#: ../cogs/settings_commands.py:1349
 #, python-brace-format
 msgid ""
 "On {channel.mention}, it's currently nighttime, and the sun will rise "
 "{time_left_sun_td}. A full night will last for {duration_of_night_td}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1370
+#: ../cogs/settings_commands.py:1361
+msgid ""
+"Enable/disable the DuckHunt API for this channel. Will give you an API key, "
+"keep that private."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1371
 msgid "👌️ Api disabled here, key deleted."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1376
+#: ../cogs/settings_commands.py:1377
 msgid "👌️ Api is now ENABLED. Your API key will be DM'ed to you."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1384
+#: ../cogs/settings_commands.py:1385
 #, python-brace-format
 msgid "{channel.mention} API key is `{api_key}`"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1392
+#: ../cogs/settings_commands.py:1393
 #, python-brace-format
 msgid ""
 "The API is disabled on {channel.mention}. Enable it with `{ctx.prefix}set "
 "api_key True`"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1398
+#: ../cogs/settings_commands.py:1399
 msgid "I couldn't DM you... Are your DMs blocked ?"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1414
+#: ../cogs/settings_commands.py:1404
+msgid ""
+"Enable or disable the channel disabled message that tells you that you've "
+"ran a command in a channel that isn't enabled."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1415
 msgid "Channel disabled messages are enabled."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1417
+#: ../cogs/settings_commands.py:1418
 msgid "Channel disabled messages are disabled. The bot will stay silent."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1443
+#: ../cogs/settings_commands.py:1428
+msgid ""
+"Commands to edit auto roles. Auto roles are roles that are given "
+"automatically to members once they reach a\n"
+"certain DH level.\n"
+"\n"
+"To work properly, roles must all be BELOW DuckHunt top role in the server "
+"hierarchy."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1444
 msgid ""
 "❌ Unknown level number. Please check the table here: <https://duckhunt.me/"
 "docs/players-guide/levels-and-experience>"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1457 ../cogs/settings_commands.py:1551
+#: ../cogs/settings_commands.py:1458 ../cogs/settings_commands.py:1552
 msgid ""
 "❌ I can't assign roles. Please make sure I have the `MANAGE_ROLES` "
 "permission."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1467 ../cogs/settings_commands.py:1560
+#: ../cogs/settings_commands.py:1468 ../cogs/settings_commands.py:1561
 #, python-brace-format
 msgid ""
 "❌ I can't assign this role. Move my top role (currently {top_role}) above "
 "the roles you want to be able to assign."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1475
+#: ../cogs/settings_commands.py:1476
 msgid "👍️ Role added to the auto_roles list."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1480
-#, python-brace-format
-msgid "👍️ Role ID {old_role} removed from the auto_roles list."
-msgstr ""
-
-#: ../cogs/settings_commands.py:1482
+#: ../cogs/settings_commands.py:1483
 msgid "❌️ No role was set for this level."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1490
+#: ../cogs/settings_commands.py:1491
 msgid "Current roles mapping:"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1504
+#: ../cogs/settings_commands.py:1499 ../cogs/settings_commands.py:1587
+#, python-brace-format
+msgid "Deleted role 🗑️ ID: {role_id}"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1505
 msgid "No level mapping is currently defined on this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1537
+#: ../cogs/settings_commands.py:1524
+msgid ""
+"Commands to edit auto prestige roles. Auto prestige roles are roles that are "
+"given automatically to members once\n"
+"they reach a certain prestige level.\n"
+"\n"
+"To work properly, roles must all be BELOW DuckHunt top role in the server "
+"hierarchy."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1538
 msgid ""
 "❌ A prestige number must be a positive integer. Please check the table "
 "here: <https://duckhunt.me/docs/players-guide/levels-and-experience>"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1568
+#: ../cogs/settings_commands.py:1569
 msgid "👍️ Role added to the auto_prestige_roles list."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1576
+#: ../cogs/settings_commands.py:1577
 msgid "Current prestige roles mapping:"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1584 ../cogs/settings_commands.py:1589
+#: ../cogs/settings_commands.py:1585 ../cogs/settings_commands.py:1590
 #, python-brace-format
 msgid "Level {i}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1586
-#, python-brace-format
-msgid "Deleted role 🗑️ ID: {role_id}"
-msgstr ""
-
-#: ../cogs/settings_commands.py:1594
+#: ../cogs/settings_commands.py:1595
 msgid "No prestige level mapping is currently defined on this channel."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1640
+#: ../cogs/settings_commands.py:1604
+msgid ""
+"Commands to edit permissions.\n"
+"\n"
+"BANNED = 0\n"
+"DEFAULT = 50\n"
+"TRUSTED = 100\n"
+"MODERATOR = 200\n"
+"ADMIN = 300\n"
+"BOT_MODERATOR = 500\n"
+"BOT_OWNER = 600"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1621
+msgid "View the current permissions"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1641
 #, python-brace-format
 msgid "{level} - {user} [`{user.id}`]"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1648
+#: ../cogs/settings_commands.py:1649
 msgid "No members have any specific rights in the server."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1664
+#: ../cogs/settings_commands.py:1656
+msgid "Edit the current permissions for a specific user"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1665
 #, python-brace-format
 msgid "❌ {target.mention}, you cannot ban yourself !"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1674
+#: ../cogs/settings_commands.py:1675
 #, python-brace-format
 msgid "{target.mention} now has a access of {level.name}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1708
+#: ../cogs/settings_commands.py:1694
+msgid ""
+"Allow the landmines game to take place here.\n"
+"\n"
+"This means that messages sent here will award points, and mines can be "
+"stpped on here."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1709
 #, python-brace-format
 msgid ""
 "The landmines game is enabled in {channel.mention}, users can trip on "
 "landmines and earn points here."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1715
+#: ../cogs/settings_commands.py:1716
 #, python-brace-format
 msgid ""
 "The landmines game is disabled in {channel.mention}, users can't trip on "
 "landmines and earn points here."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1746
+#: ../cogs/settings_commands.py:1732
+msgid ""
+"Allow landmines commands to be ran in this channel.\n"
+"\n"
+"This is useful to limit defuses, stats and more to a selected channel."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1747
 #, python-brace-format
 msgid "Members can run landmines commands in {channel.mention}."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1753
+#: ../cogs/settings_commands.py:1754
 #, python-brace-format
 msgid "Members can't run landmines commands in {channel.mention}"
 msgstr ""
 
-#: ../cogs/settings_commands.py:1776
+#: ../cogs/settings_commands.py:1766
+msgid "Set your preference on whether replies from the bot should ping you"
+msgstr ""
+
+#: ../cogs/settings_commands.py:1777
 msgid "You'll now be pinged in replies from the bot."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1778
+#: ../cogs/settings_commands.py:1779
 msgid "You wont be pinged anymore in replies from the bot."
 msgstr ""
 
-#: ../cogs/settings_commands.py:1824
+#: ../cogs/settings_commands.py:1784
+msgid ""
+"Change/view your own language.\n"
+"\n"
+"Specify your language as a 2/5 letters code. For example, if you live in "
+"France, you'd use fr or fr_FR.\n"
+"In Québec, you could use fr_CA.\n"
+"\n"
+"Some messages will use your preferred language, usually when the bot "
+"communicates with you in DM."
+msgstr ""
+
+#: ../cogs/settings_commands.py:1825
 #, python-brace-format
 msgid "Your language is set to `{language}` [{language_name}]."
 msgstr ""
 
 #: ../cogs/shopping_commands.py:35
 msgid "Shop"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:41
+msgid "Buy items here"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:55
+msgid "Adds a bullet to your current magazine. [7 exp]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:70
@@ -3019,6 +2698,10 @@ msgstr ""
 #: ../cogs/shopping_commands.py:90
 msgid ""
 "💡 Next time, you might want to buy a magazine, it'll be cheaper for you 😁"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:96
+msgid "Adds a magazine in your backpack. [13 exp]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:112
@@ -3039,6 +2722,10 @@ msgstr ""
 msgid ""
 "💸 You added a magazine in your weapon. [Bought: -{ITEM_COST} exp, total "
 "{db_hunter.experience} exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:142
+msgid "Buy AP ammo to double the damage you do to super ducks. [15 exp/24 hrs]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:152 ../cogs/shopping_commands.py:212
@@ -3065,6 +2752,12 @@ msgid ""
 "{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
+#: ../cogs/shopping_commands.py:202
+msgid ""
+"Buy Explosive ammo to TRIPLE the damage you do to super ducks. [25 exp/24 "
+"hrs]"
+msgstr ""
+
 #: ../cogs/shopping_commands.py:230
 #, python-brace-format
 msgid "❌ Your gun is already using explosive ammo for {time_delta}!"
@@ -3075,6 +2768,10 @@ msgstr ""
 msgid ""
 "💸 You bought some **EXPLOSIVE** ammo. Thrice the damage, that'll be bloody! "
 "[Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:256
+msgid "Buy back your weapon from the police if it was confiscated. [30 exp]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:268
@@ -3088,6 +2785,10 @@ msgid ""
 "[Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
+#: ../cogs/shopping_commands.py:289
+msgid "Add some grease in your weapon to prevent jamming. [8 exp/24 hrs]"
+msgstr ""
+
 #: ../cogs/shopping_commands.py:302
 msgid ""
 "❌ Your gun is already perfectly greased, you don't need any more of that."
@@ -3098,6 +2799,10 @@ msgstr ""
 msgid ""
 "💸 You added some grease to your weapon to reduce jamming for a day. "
 "[Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:326
+msgid "Add a sight to your weapon to improve accuracy. [6 exp/12 shots]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:339
@@ -3114,6 +2819,12 @@ msgid ""
 "few shots. [Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
+#: ../cogs/shopping_commands.py:361
+msgid ""
+"Add an infrared detector to your weapon. Save bullets and shots. [15 exp/6 "
+"shots]"
+msgstr ""
+
 #: ../cogs/shopping_commands.py:374
 #, python-brace-format
 msgid ""
@@ -3125,8 +2836,12 @@ msgstr ""
 #, python-brace-format
 msgid ""
 "💸 You added an infrared detector to your weapon. If you can't see ducks, "
-"you can't shoot them. [Bought: -{ITEM_COST} exp, total {db_hunter."
-"experience} exp]"
+"you can't shoot them. [Bought: -{ITEM_COST} exp, total "
+"{db_hunter.experience} exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:396
+msgid "Add a silencer to your weapon to prevent scaring ducks. [5 exp/24* hrs]"
 msgstr ""
 
 #: ../cogs/shopping_commands.py:415
@@ -3147,11 +2862,27 @@ msgstr ""
 #, python-brace-format
 msgid ""
 "💸 You added a silencer to your weapon. Ducks are still afraid of the noise, "
-"but you don't make any. [Bought: -{ITEM_COST} exp, total {db_hunter."
-"experience} exp]"
+"but you don't make any. [Bought: -{ITEM_COST} exp, total "
+"{db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:471
+#: ../cogs/shopping_commands.py:449
+msgid ""
+"Buy a 4-Leaf clover to get more exp for every duck you kill :). [13 exp/24 "
+"hrs]\n"
+"\n"
+"You can always buy a new clover during the florist event, but the price will "
+"be doubled if you had a clover already."
+msgstr ""
+
+#: ../cogs/shopping_commands.py:465
+#, python-brace-format
+msgid ""
+"❌ Sorry, there is way too much sand around, I can't harvest any clovers for "
+"you... You'll just have to wait until it passes (`{prefix}event`)"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:480
 #, python-brace-format
 msgid ""
 "❌ You tried to throw your old clover to buy a new one at the new florist. "
@@ -3159,20 +2890,20 @@ msgid ""
 "littering fine of {fine} exp."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:481
+#: ../cogs/shopping_commands.py:490
 #, python-brace-format
 msgid ""
 "🍀 You throw your old clover to buy a new one at the new florist. "
 "Unfortunately, a cop catches you and fines you {fine} exp for littering."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:493
+#: ../cogs/shopping_commands.py:502
 #, python-brace-format
 msgid ""
 "❌ You already use a 4-Leaf clover. Try your luck again in {time_delta}!"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:520
+#: ../cogs/shopping_commands.py:529
 #, python-brace-format
 msgid ""
 "🍀 You bought a 4-Leaf clover. Every time you kill a duck, you'll get "
@@ -3180,21 +2911,29 @@ msgid ""
 "{db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:559
+#: ../cogs/shopping_commands.py:542
+msgid "Protects from mirror-induced glare. [5 exp/24 hrs]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:568
 #, python-brace-format
 msgid ""
 "😎 You bought sunglasses, again... What a waste. [Bought: -{ITEM_COST} exp, "
 "total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:567
+#: ../cogs/shopping_commands.py:576
 #, python-brace-format
 msgid ""
-"😎 You bought sunglasses. [Bought: -{ITEM_COST} exp, total {db_hunter."
-"experience} exp]"
+"😎 You bought sunglasses. [Bought: -{ITEM_COST} exp, total "
+"{db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:594
+#: ../cogs/shopping_commands.py:584
+msgid "A new set of clothes. Useful if you are wet. [7 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:603
 #, python-brace-format
 msgid ""
 "💸 You bought some new clothes. You look very good. Maybe the ducks will "
@@ -3202,25 +2941,33 @@ msgid ""
 "exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:625
+#: ../cogs/shopping_commands.py:611
+msgid "Clean your gun, removing sabotage and sand. [7 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:634
 #, python-brace-format
 msgid ""
 "💸 You've just cleaned your weapon. Could've just shot once, but heh "
 "¯\\_(ツ)_/¯. [Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:641 ../cogs/shopping_commands.py:700
-#: ../cogs/shopping_commands.py:743 ../cogs/shopping_commands.py:811
+#: ../cogs/shopping_commands.py:642
+msgid "Dazzle another hunter using the power of sunlight. [7 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:650 ../cogs/shopping_commands.py:709
+#: ../cogs/shopping_commands.py:752 ../cogs/shopping_commands.py:820
 msgid "❌ Don't play with fire, kid! Go somewhere else."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:646 ../cogs/shopping_commands.py:705
-#: ../cogs/shopping_commands.py:748 ../cogs/shopping_commands.py:816
+#: ../cogs/shopping_commands.py:655 ../cogs/shopping_commands.py:714
+#: ../cogs/shopping_commands.py:757 ../cogs/shopping_commands.py:825
 #, python-brace-format
 msgid "❌ I don't think {target.mention} can play DuckHunt yet..."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:672
+#: ../cogs/shopping_commands.py:681
 #, python-brace-format
 msgid ""
 "💸 You are redirecting ☀️ sunlight towards {target.mention} eyes 👀 using "
@@ -3228,75 +2975,110 @@ msgid ""
 "{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:682
+#: ../cogs/shopping_commands.py:691
 #, python-brace-format
 msgid ""
 "💸 You are redirecting ☀️ sunlight towards {target.mention} eyes 👀 using "
 "your mirror. [Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:726
+#: ../cogs/shopping_commands.py:700
+msgid ""
+"Throw sand into another player weapon.\n"
+"This will increase their jamming chances for their next shot. [7 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:735
 #, python-brace-format
 msgid ""
 "💸 You threw sand in {target.mention} weapon... Not cool! [Bought: -"
 "{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:777
+#: ../cogs/shopping_commands.py:744
+msgid ""
+"Throw a bucket of water on the hunter of your choice,\n"
+"forcing them to wait 1h for their clothes to dry before hunting again. [10 "
+"exp/1* hrs]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:786
 #, python-brace-format
 msgid ""
 "💸 You threw water on {target.mention}... But they have a raincoat on. "
 "[Fail: -{ITEM_COST} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:785
+#: ../cogs/shopping_commands.py:794
 #, python-brace-format
 msgid ""
 "💸 You threw some icelandic water on {target.mention}... They can't hunt for "
 "**three** hours! [Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:794
+#: ../cogs/shopping_commands.py:803
 #, python-brace-format
 msgid ""
 "💸 You threw water on {target.mention}... They can't hunt for an hour! "
 "[Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:835
+#: ../cogs/shopping_commands.py:812
+msgid ""
+"Sabotage the weapon of another player.\n"
+"Their gun will jam and explode in their face the next time they press the "
+"trigger. [14* exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:844
 msgid "❌ That weapon is already sabotaged."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:852
+#: ../cogs/shopping_commands.py:861
 #, python-brace-format
 msgid ""
 "💸 You sabotaged {target.mention} weapon... They don't know... yet! [Bought: "
 "-{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:861
+#: ../cogs/shopping_commands.py:870
 #, python-brace-format
 msgid ""
-"I couldn't DM you... Are your DMs blocked ? Anyway, you sabotaged {target."
-"name} weapon... They don't know... yet! [Bought: -{ITEM_COST} exp, total "
-"{db_hunter.experience} exp]"
+"I couldn't DM you... Are your DMs blocked ? Anyway, you sabotaged "
+"{target.name} weapon... They don't know... yet! [Bought: -{ITEM_COST} exp, "
+"total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:905
+#: ../cogs/shopping_commands.py:880
+msgid "Place a decoy to make a duck spawn in the next 10 minutes. [8 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:921
 #, python-brace-format
 msgid ""
 "💸 You placed a decoy on the channel, the ducks will come soon! [Bought: -"
 "{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:946
+#: ../cogs/shopping_commands.py:929
+#, python-brace-format
+msgid ""
+"💸 You placed decoys on the channel, the ducks will come soon! [Bought: -"
+"{ITEM_COST} exp, total {db_hunter.experience} exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:937
+msgid "Spawn a fake duck in exactly 90 seconds. [15 exp]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:970
 #, python-brace-format
 msgid ""
 "💸 You started a mechanical duck on {channel.mention}, it will spawn in 90 "
 "seconds. [Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:955
+#: ../cogs/shopping_commands.py:979
 #, python-brace-format
 msgid ""
 "💸 You started a mechanical duck on {channel.mention}, it will spawn in 90 "
@@ -3304,11 +3086,17 @@ msgid ""
 "**I couldn't DM you this message**"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:977
+#: ../cogs/shopping_commands.py:987
+msgid ""
+"Protect yourself from water. If you are already wet, it also can be used as "
+"a change. [15 exp/24 hrs]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:1001
 msgid "❌ I'm afraid you cannot choose your coat color yet."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:990
+#: ../cogs/shopping_commands.py:1014
 #, python-brace-format
 msgid ""
 "💸 You bought a new, **{color}** coat. \n"
@@ -3322,22 +3110,32 @@ msgid ""
 "[Bought: -{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1033
+#: ../cogs/shopping_commands.py:1045
+msgid ""
+"Avoid penalties if you accidentally kill another hunter. [15 exp/24 hrs]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:1057
 msgid "❌ You already use a kill license."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1044
+#: ../cogs/shopping_commands.py:1068
 #, python-brace-format
 msgid ""
 "💸 You bought a kill license. Accidental kills are now allowed. [Bought: -"
 "{ITEM_COST} exp, total {db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1073
+#: ../cogs/shopping_commands.py:1087
+msgid ""
+"Automatically reloads your weapon every time it's necessary. [35 exp/24 hrs]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:1097
 msgid "❌ You already have an automatic reloader."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1086
+#: ../cogs/shopping_commands.py:1110
 #, python-brace-format
 msgid ""
 "💸 You bought an auto reloader for your weapon. It'll reload automatically "
@@ -3345,11 +3143,16 @@ msgid ""
 "{db_hunter.experience} exp]"
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1105
+#: ../cogs/shopping_commands.py:1119
+msgid ""
+"Never miss a shot again with Homing Projectiles. [150 exp/Limited Duration]"
+msgstr ""
+
+#: ../cogs/shopping_commands.py:1129
 msgid "❌ You already have homing bullets."
 msgstr ""
 
-#: ../cogs/shopping_commands.py:1119
+#: ../cogs/shopping_commands.py:1143
 #, python-brace-format
 msgid ""
 "💸 You are now using the brand new Homing Bullets made by CACAD (the Comitee "
@@ -3374,9 +3177,33 @@ msgstr ""
 msgid "Miscellaneous"
 msgstr ""
 
+#: ../cogs/simple_commands.py:95
+msgid ""
+"Check that the bot is online, give the latency between the bot and Discord "
+"servers."
+msgstr ""
+
 #: ../cogs/simple_commands.py:107
 #, python-brace-format
 msgid "Pong. — Time taken: {miliseconds}ms"
+msgstr ""
+
+#: ../cogs/simple_commands.py:112
+msgid "Returns the wiki URL"
+msgstr ""
+
+#: ../cogs/simple_commands.py:123
+msgid "Get the URL to invite the bot"
+msgstr ""
+
+#: ../cogs/simple_commands.py:131
+msgid "Get a discord invite to the support server."
+msgstr ""
+
+#: ../cogs/simple_commands.py:139
+msgid ""
+"Get the time when you'll get free magazines and your weapon back from the "
+"police"
 msgstr ""
 
 #: ../cogs/simple_commands.py:153
@@ -3384,11 +3211,19 @@ msgstr ""
 msgid "You'll get back your weapon and magazines {formatted_delta}"
 msgstr ""
 
+#: ../cogs/simple_commands.py:161
+msgid "Get the bot prefixes"
+msgstr ""
+
 #: ../cogs/simple_commands.py:175
 #, python-brace-format
 msgid ""
 "My prefix here is {local_prefix}. You can also call me with any of the "
 "global prefixes : {global_prefixes_list}"
+msgstr ""
+
+#: ../cogs/simple_commands.py:190
+msgid "Thanks to those fine people who (helped) make the bot"
 msgstr ""
 
 #: ../cogs/simple_commands.py:202
@@ -3449,8 +3284,8 @@ msgstr ""
 #: ../cogs/simple_commands.py:249
 #, python-brace-format
 msgid ""
-"The bot is translated in MANY languages! Translators are listed in `{ctx."
-"prefix}translators`."
+"The bot is translated in MANY languages! Translators are listed in "
+"`{ctx.prefix}translators`."
 msgstr ""
 
 #: ../cogs/simple_commands.py:262
@@ -3469,12 +3304,74 @@ msgid ""
 "`embed_links` permission. Contact your friendly neighbourhood server admin."
 msgstr ""
 
+#: ../cogs/simple_commands.py:278
+msgid "Thanks to those fine people who (helped) translate the bot"
+msgstr ""
+
+#: ../cogs/simple_commands.py:303
+msgid "For when you misspell the pan command."
+msgstr ""
+
 #: ../cogs/simple_commands.py:308
 msgid "You don't have to go right now"
 msgstr ""
 
+#: ../cogs/simple_commands.py:313
+msgid "For when you misspell the reload command."
+msgstr ""
+
+#: ../cogs/simple_commands.py:321
+msgid "I only get one eye"
+msgstr ""
+
+#: ../cogs/simple_commands.py:329
+msgid "Who doesn't need eyes"
+msgstr ""
+
+#: ../cogs/simple_commands.py:337
+msgid "I hav long nek"
+msgstr ""
+
+#: ../cogs/simple_commands.py:348
+msgid "It's impossible."
+msgstr ""
+
+#: ../cogs/simple_commands.py:363
+msgid ""
+"Vote for a boss to spawn for a minute.\n"
+"This is an unfair vote: while it needs people to vote quickly for a boss,\n"
+"if someone vote against, the boss won't spawn."
+msgstr ""
+
+#: ../cogs/simple_commands.py:447
+msgid "Who doesn't need cows ?"
+msgstr ""
+
 #: ../cogs/simple_commands.py:453
 msgid "Hi, fellow cow lover"
+msgstr ""
+
+#: ../cogs/simple_commands.py:460
+msgid "When you don't have eyes"
+msgstr ""
+
+#: ../cogs/simple_commands.py:468
+msgid "I guess that just says ¯\\_(ツ)_/¯"
+msgstr ""
+
+#: ../cogs/simple_commands.py:476
+msgid "When you need some good laughs"
+msgstr ""
+
+#: ../cogs/simple_commands.py:484
+msgid ""
+"See the current global event.\n"
+"\n"
+"Events are rolled by the bot at the start of each hour, and last for one "
+"full hour.\n"
+"Many events exist, and you will want to take advantage of seeing them, as "
+"they can bring you luck, money or even\n"
+"better : EXPERIENCE !"
 msgstr ""
 
 #: ../cogs/simple_commands.py:500
@@ -3486,6 +3383,10 @@ msgstr ""
 msgid ""
 "Events last for one hour from the beginning to the end of the hour. Ending "
 "in {formatted_td}"
+msgstr ""
+
+#: ../cogs/simple_commands.py:522
+msgid "This returns the current bot time."
 msgstr ""
 
 #: ../cogs/simple_commands.py:531
@@ -3502,28 +3403,32 @@ msgstr ""
 msgid "Statistics"
 msgstr ""
 
+#: ../cogs/statistics_experience_commands.py:65
+msgid "Get some quickstats about yourself (or someone else)."
+msgstr ""
+
 #: ../cogs/statistics_experience_commands.py:76
 #, python-brace-format
 msgid "{target.name} statistics (click me!)."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:84 ../utils/models.py:986
+#: ../cogs/statistics_experience_commands.py:84 ../utils/models.py:996
 msgid "Bullets"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:89 ../utils/models.py:992
+#: ../cogs/statistics_experience_commands.py:89 ../utils/models.py:1002
 msgid "Magazines"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:93 ../utils/models.py:960
+#: ../cogs/statistics_experience_commands.py:93 ../utils/models.py:970
 msgid "Experience"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:95 ../utils/models.py:965
+#: ../cogs/statistics_experience_commands.py:95 ../utils/models.py:975
 msgid "Level"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:100 ../utils/models.py:972
+#: ../cogs/statistics_experience_commands.py:100 ../utils/models.py:982
 msgid "Accuracy"
 msgstr ""
 
@@ -3533,13 +3438,17 @@ msgstr ""
 msgid "{level_reliability} % (Real: {real_reliability} %)"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:109 ../utils/models.py:979
+#: ../cogs/statistics_experience_commands.py:109 ../utils/models.py:989
 msgid "Reliability"
 msgstr ""
 
 #: ../cogs/statistics_experience_commands.py:120
 #, python-brace-format
 msgid "Level {level}"
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:129
+msgid "Get shooting stats (for you or someone else)."
 msgstr ""
 
 #: ../cogs/statistics_experience_commands.py:140
@@ -3725,141 +3634,253 @@ msgstr ""
 msgid "Armored ducks"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:356
+#: ../cogs/statistics_experience_commands.py:330
+msgid "Cartographer ducks"
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:331
+msgid "Night ducks"
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:347
+msgid "Get best times to kill of ducks (for you or someone else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:358
 #, python-brace-format
 msgid "{target.name} best times."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:365
+#: ../cogs/statistics_experience_commands.py:367
 msgid "Never killed any"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:394
+#: ../cogs/statistics_experience_commands.py:385
+msgid "Get number of each type of duck killed (for you or someone else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:396
 #, python-brace-format
 msgid "{target.name} kill counts."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:421
+#: ../cogs/statistics_experience_commands.py:412
+msgid "Get number of each type of duck hugged (for you or someone else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:423
 #, python-brace-format
 msgid "{target.name} hugs counts."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:430
+#: ../cogs/statistics_experience_commands.py:432
 msgid "Players"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:435
+#: ../cogs/statistics_experience_commands.py:437
 msgid "Hugs when dead"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:454
+#: ../cogs/statistics_experience_commands.py:445
+msgid "Get number of each type of duck hurt (for you or someone else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:456
 #, python-brace-format
 msgid "{target.name} hurt counts."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:477
+#: ../cogs/statistics_experience_commands.py:468
+msgid ""
+"Get number of each type of duck that resisted a shot (for you or someone "
+"else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:479
 #, python-brace-format
 msgid "{target.name} resisted counts."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:508
+#: ../cogs/statistics_experience_commands.py:499
+msgid ""
+"Get number of each type of duck that fled following a shot (for you or "
+"someone else)."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:510
 #, python-brace-format
 msgid "{target.name} scared ducks."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:531
+#: ../cogs/statistics_experience_commands.py:522
+msgid "Show your/someone else achievements in the channel"
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:533
 #, python-brace-format
 msgid "{target.name} achievements."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:557
+#: ../cogs/statistics_experience_commands.py:548
+msgid "Send some of your experience to another player."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:559
 msgid "❌ You cant send experience to yourself."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:563
-#: ../cogs/statistics_experience_commands.py:613
+#: ../cogs/statistics_experience_commands.py:565
+#: ../cogs/statistics_experience_commands.py:615
 #, python-brace-format
 msgid "❌ I'm not sure that {target.mention} can play DuckHunt."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:570
+#: ../cogs/statistics_experience_commands.py:572
 msgid "❌ You need to send more experience than this."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:574
+#: ../cogs/statistics_experience_commands.py:576
 msgid "❌ You don't have enough experience 🤣."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:589
+#: ../cogs/statistics_experience_commands.py:591
 #, python-brace-format
 msgid ""
-"🏦 You sent {recived} experience to {reciver.mention}. A tax of {db_channel."
-"tax_on_user_send}% was applied to this transaction (taking {tax} exp out of "
-"the total sent)."
+"🏦 You sent {recived} experience to {reciver.mention}. A tax of "
+"{db_channel.tax_on_user_send}% was applied to this transaction (taking {tax} "
+"exp out of the total sent)."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:625
+#: ../cogs/statistics_experience_commands.py:605
+msgid "Give some experience to another player. This is a cheat."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:627
 #, python-brace-format
 msgid "💰️ You gave {amount} experience to {reciver.mention}. "
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:640
+#: ../cogs/statistics_experience_commands.py:636
+msgid "Who's the best ?"
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:642
 #, python-brace-format
 msgid "Top Scores on #{channel}"
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:666
+#: ../cogs/statistics_experience_commands.py:653
+msgid ""
+"Delete scores for a specific user from the channel. The target can be an ID "
+"or a mention.\n"
+"\n"
+"Use an ID if the user you want to remove has since left the server.\n"
+"Data will not be recoverable, and there is no confirmation dialog. Type with "
+"caution.\n"
+"\n"
+"If you need a backup of the user data, you can use the DuckHunt API to "
+"download the scores and statistics."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:668
 #, python-brace-format
 msgid "{target} data was deleted from this channel."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:699
+#: ../cogs/statistics_experience_commands.py:679
+msgid ""
+"Delete scores for all users on this channel or on the specified channel ID.\n"
+"\n"
+"Data will not be recoverable, and there is no confirmation dialog. Type with "
+"caution.\n"
+"This command will execute on the *current channel* if no ID is provided.\n"
+"If you pass an ID, the bot will check whether the channel still exist. If it "
+"does, it'll refuse to delete to\n"
+"prevent mistakes. You'll have to run the command in the correct channel. If "
+"it doesn't, but the channel was in\n"
+"the same guild/server, scores will be deleted.\n"
+"\n"
+"If you need a backup of the channel data, you can use the DuckHunt API to "
+"download the scores and statistics for\n"
+"everyone who ever played.\n"
+"\n"
+"Note that the channel itself wont be deleted, only the scores are."
+msgstr ""
+
+#: ../cogs/statistics_experience_commands.py:701
 #, python-brace-format
 msgid ""
 "❌ The channel {channel.mention} still exists on the server. Please run the "
 "command from there."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:716
+#: ../cogs/statistics_experience_commands.py:718
 msgid ""
 "❌ The channel used to exist but on a different server. I can't confirm you "
 "have the correct rights on that server. Please use this command in the right "
 "server, or contact support : <https://duckhunt.me/support>."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:725
+#: ../cogs/statistics_experience_commands.py:727
 msgid ""
 "❌ I can't find a channel with that ID. Please check the given ID, or "
 "contact support : <https://duckhunt.me/support>."
 msgstr ""
 
-#: ../cogs/statistics_experience_commands.py:739
+#: ../cogs/statistics_experience_commands.py:741
 #, python-brace-format
 msgid ""
 "Scores and hunters data were removed from the game, but the game wasn't "
 "stopped... You can use `{ctx.prefix}settings enabled False` to stop the game."
 msgstr ""
 
-#: ../cogs/support_server_commands.py:21
+#: ../cogs/support_server_commands.py:1
+msgid ""
+"Some example of commands that can be used only in the bot support server."
+msgstr ""
+
+#: ../cogs/support_server_commands.py:23
 msgid "Support team: misc"
 msgstr ""
 
-#: ../cogs/support_server_commands.py:191
+#: ../cogs/support_server_commands.py:168
+msgid "Check the status of every shard the bot is hosting."
+msgstr ""
+
+#: ../cogs/support_server_commands.py:196
+msgid ""
+"Shows a paginator with the most used commands on the bot. This is the poor "
+"version of a bot analytics.\n"
+"The counters get reset every time the bot reboot."
+msgstr ""
+
+#: ../cogs/support_server_commands.py:206
 msgid "Most used commands"
 msgstr ""
 
-#: ../cogs/support_server_commands.py:193
+#: ../cogs/support_server_commands.py:208
 #, python-brace-format
 msgid "{n} uses"
 msgstr ""
 
-#: ../cogs/support_server_commands.py:210
+#: ../cogs/support_server_commands.py:215
+msgid ""
+"Shows a paginator with the users that have used the bot the most. This is "
+"again the poor version of a bot analytics.\n"
+"The counters get reset every time the bot reboot."
+msgstr ""
+
+#: ../cogs/support_server_commands.py:225
 msgid "Top users"
 msgstr ""
 
-#: ../cogs/support_server_commands.py:212
+#: ../cogs/support_server_commands.py:227
 #, python-brace-format
 msgid "{n} commands used"
+msgstr ""
+
+#: ../cogs/tags.py:1
+msgid "Tags are snippet of text that can be used to quickly send a message."
 msgstr ""
 
 #: ../cogs/tags.py:136
@@ -3883,6 +3904,27 @@ msgstr ""
 msgid "Support: tags"
 msgstr ""
 
+#: ../cogs/tags.py:182
+msgid ""
+"Show a given tag based on the name.\n"
+"\n"
+"The command accept tags names or aliases, and will display then in a nice "
+"paginator, directly in discord.\n"
+"You can click the link in the title to read the tag online if you prefer.\n"
+"\n"
+"You can add mentions at the end of your message to allow others to control "
+"the tag pagination too."
+msgstr ""
+
+#: ../cogs/tags.py:200
+msgid "Commands to interact with tags : creations, editions, deletions, ..."
+msgstr ""
+
+#: ../cogs/tags.py:208
+msgid ""
+"Create a new tag. The tag name must not be an existing tag or tag alias."
+msgstr ""
+
 #: ../cogs/tags.py:222 ../cogs/tags.py:301
 msgid "❌ You didn't specify what you want your tag to say."
 msgstr ""
@@ -3894,6 +3936,13 @@ msgstr ""
 #: ../cogs/tags.py:231
 #, python-brace-format
 msgid "👌 Tag created: {tag.name} (`{tag.pk}`)"
+msgstr ""
+
+#: ../cogs/tags.py:235
+msgid ""
+"Alias an existing tag to a new name.\n"
+"This is useful to give the same tag multiple names, and be able to edit them "
+"in sync."
 msgstr ""
 
 #: ../cogs/tags.py:249
@@ -3910,6 +3959,10 @@ msgid ""
 "👌 Alias created: {tag_alias.name} -> {tag_alias.tag.name} (`{tag_alias.pk}`)"
 msgstr ""
 
+#: ../cogs/tags.py:272
+msgid "Edit an existing tag, changing the text."
+msgstr ""
+
 #: ../cogs/tags.py:280 ../cogs/tags.py:354
 msgid "❌ This tag doesn't exist yet. You might want to create it."
 msgstr ""
@@ -3923,6 +3976,10 @@ msgstr ""
 msgid "👌 Tag {tag.name} edited."
 msgstr ""
 
+#: ../cogs/tags.py:310
+msgid "Delete an existing tag."
+msgstr ""
+
 #: ../cogs/tags.py:317
 msgid "❌ This tag doesn't exist."
 msgstr ""
@@ -3934,6 +3991,16 @@ msgstr ""
 #: ../cogs/tags.py:330
 #, python-brace-format
 msgid "👌 Tag {tag.name} deleted."
+msgstr ""
+
+#: ../cogs/tags.py:334
+msgid "List all the existing tags."
+msgstr ""
+
+#: ../cogs/tags.py:345
+msgid ""
+"View the raw version of the tag, with markdown escaped. This is useful to "
+"use as a base for editing a tag."
 msgstr ""
 
 #: ../utils/achievements.py:8
@@ -4056,15 +4123,13 @@ msgstr ""
 msgid "Sabotage the gun of someone that planned to shoot at you."
 msgstr ""
 
-#: ../utils/bot_class.py:180
-msgid "https://duckhunt.me/support"
+#: ../utils/bot_class.py:80
+msgid ""
+"This function is run once, and is used to setup the bot async features, like "
+"the ClientSession from aiohttp."
 msgstr ""
 
-#: ../utils/bot_class.py:182
-msgid "https://duckhunt.me/docs/players-guide/players-quickstart"
-msgstr ""
-
-#: ../utils/bot_class.py:171
+#: ../utils/bot_class.py:195
 #, python-brace-format
 msgid ""
 "Hello! The following message (written by the owner of DuckHunt) will give "
@@ -4084,6 +4149,14 @@ msgid ""
 "this message!"
 msgstr ""
 
+#: ../utils/bot_class.py:204
+msgid "https://duckhunt.me/support"
+msgstr ""
+
+#: ../utils/bot_class.py:206
+msgid "https://duckhunt.me/docs/players-guide/players-quickstart"
+msgstr ""
+
 #: ../utils/bushes.py:21
 msgid ""
 "Searching the bushes around the duck, you found... **Some trash lying "
@@ -4094,6 +4167,12 @@ msgstr ""
 msgid ""
 "Searching the bushes around the duck, you found... **Some trash lying "
 "around**. You didn't take it, you had already too many..."
+msgstr ""
+
+#: ../utils/bushes.py:35
+msgid ""
+"Try and give the item if possible, then returns True. If not possible "
+"(inventory full), return False"
 msgstr ""
 
 #: ../utils/bushes.py:43
@@ -4169,12 +4248,32 @@ msgid ""
 "Searching the bushes around the duck, you found... **An infrared detector**."
 msgstr ""
 
-#: ../utils/coats.py:19
-msgid "White"
+#: ../utils/checks.py:8
+msgid "Exception raised when a command is not ran in the specified server."
+msgstr ""
+
+#: ../utils/checks.py:15
+msgid "Exception raised when a command is not ran in the specified channel."
+msgstr ""
+
+#: ../utils/checks.py:22
+msgid "Exception raised when a member is ignored by the bot"
+msgstr ""
+
+#: ../utils/checks.py:26
+msgid "Exception raised when the access level of a Member is too low."
+msgstr ""
+
+#: ../utils/checks.py:34 ../utils/checks.py:38
+msgid "Exception raised when the channel wasn't enabled."
 msgstr ""
 
 #: ../utils/coats.py:19
 msgid "A useful coat when it rains."
+msgstr ""
+
+#: ../utils/coats.py:19
+msgid "White"
 msgstr ""
 
 #: ../utils/coats.py:21
@@ -4212,11 +4311,11 @@ msgid "Hungry for blood: Increase your murder skills, reduce murder penalties."
 msgstr ""
 
 #: ../utils/coats.py:33
-msgid "Yellow"
+msgid "Sun powers: Mirrors are less effective against you."
 msgstr ""
 
 #: ../utils/coats.py:33
-msgid "Sun powers: Mirrors are less effective against you."
+msgid "Yellow"
 msgstr ""
 
 #: ../utils/coats.py:35
@@ -4258,119 +4357,150 @@ msgid ""
 "a random color."
 msgstr ""
 
-#: ../utils/ducks.py:49
+#: ../utils/ducks.py:47
+msgid "The standard duck. Kill it with the pan command"
+msgstr ""
+
+#: ../utils/ducks.py:51
 msgid "normal"
 msgstr ""
 
-#: ../utils/ducks.py:279
+#: ../utils/ducks.py:292
 #, python-brace-format
 msgid "of which one is a normal duck"
 msgid_plural "of which {this_ducks_killed} are normal ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:308
+#: ../utils/ducks.py:321
 #, python-brace-format
 msgid "**Killed**: {normal_exp} exp"
 msgstr ""
 
-#: ../utils/ducks.py:312
+#: ../utils/ducks.py:325
 #, python-brace-format
 msgid "**2-leaf Clover**: {bonus_experience} exp"
 msgstr ""
 
-#: ../utils/ducks.py:314
+#: ../utils/ducks.py:327
 #, python-brace-format
 msgid "**4-leaf Clover**: {bonus_experience} exp"
 msgstr ""
 
-#: ../utils/ducks.py:317
+#: ../utils/ducks.py:330
 #, python-brace-format
 msgid "**Prestige**: {prestige_experience} exp"
 msgstr ""
 
-#: ../utils/ducks.py:322
+#: ../utils/ducks.py:333
+#, python-brace-format
+msgid "**Holiday Bonus**: {holiday_bonus_experience} exp"
+msgstr ""
+
+#: ../utils/ducks.py:338
 #, python-brace-format
 msgid ""
 "{killer.mention} killed the duck in {spawned_for_str}, for a total of "
 "{total_ducks_killed} ({ncategory_killed}) [{splits_formatted}]"
 msgstr ""
 
-#: ../utils/ducks.py:337
+#: ../utils/ducks.py:353
 #, python-brace-format
 msgid "{hunter.mention} scared the duck away."
 msgstr ""
 
-#: ../utils/ducks.py:349
+#: ../utils/ducks.py:365
 #, python-brace-format
 msgid ""
 "{hurter.mention} hurt the duck [**SUPER DUCK detected**: {lives_left}/"
 "{total_lives}][**Damage** : -{damage}]"
 msgstr ""
 
-#: ../utils/ducks.py:357
+#: ../utils/ducks.py:373
 #, python-brace-format
 msgid ""
 "{hurter.mention} hurt the duck [**SUPER DUCK detected**][**Damage** : -"
 "{damage}]"
 msgstr ""
 
-#: ../utils/ducks.py:366
+#: ../utils/ducks.py:382
 #, python-brace-format
 msgid "{hurter.mention}, the duck RESISTED. [**ARMORED DUCK detected**]"
 msgstr ""
 
-#: ../utils/ducks.py:374 ../utils/ducks.py:1042
+#: ../utils/ducks.py:390 ../utils/ducks.py:1120
 #, python-brace-format
 msgid "{hugger.mention} hugged the duck. So cute! [**Hug**: +{experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:380
+#: ../utils/ducks.py:396
 msgid "<:Wizzz:505828171397070848> Wizzz huggy ducky! So cute!"
 msgstr ""
 
-#: ../utils/ducks.py:382
+#: ../utils/ducks.py:398
 #, python-brace-format
 msgid ""
 "{hugger.mention} tried to hug the duck. So cute! Unfortunately, the duck "
 "hates you, because you killed all his family. [**FAIL**: {experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:714
+#: ../utils/ducks.py:678
+msgid "The duck was killed by the current target player"
+msgstr ""
+
+#: ../utils/ducks.py:759
+msgid ""
+"This function remove lives from a duck and returns True if the duck was "
+"killed, False otherwise"
+msgstr ""
+
+#: ../utils/ducks.py:766
+msgid "Just in case you want to do something after a duck died."
+msgstr ""
+
+#: ../utils/ducks.py:788
+msgid "A rare duck that does *not* say anything when it spawns."
+msgstr ""
+
+#: ../utils/ducks.py:792
 msgid "ghost"
 msgstr ""
 
-#: ../utils/ducks.py:720
+#: ../utils/ducks.py:798
 #, python-brace-format
 msgid "of which one is a ghost duck"
 msgid_plural "of which {this_ducks_killed} are ghost ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:744
+#: ../utils/ducks.py:818
+msgid "Duck that will ask a simple math question to be killed"
+msgstr ""
+
+#: ../utils/ducks.py:822
 msgid "prof"
 msgstr ""
 
-#: ../utils/ducks.py:794
+#: ../utils/ducks.py:872
 #, python-brace-format
 msgid "of which one is a professor duck"
 msgid_plural "of which {this_ducks_killed} are Pr. ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:803
+#: ../utils/ducks.py:881
 #, python-brace-format
 msgid "Hey, genius! What's {operation}?"
 msgstr ""
 
-#: ../utils/ducks.py:815
+#: ../utils/ducks.py:893
 #, python-brace-format
 msgid ""
 "Come on, {hurter.mention}! I asked you a question! What's {operation}? "
 "Answer with `dh!bang <answer>`."
 msgstr ""
 
-#: ../utils/ducks.py:826
+#: ../utils/ducks.py:904
 #, python-brace-format
 msgid ""
 "Come on, {hurter.mention}! I bet even a calculator could outsmart you. "
@@ -4378,33 +4508,33 @@ msgid ""
 "(`dh!bang <answer>`)"
 msgstr ""
 
-#: ../utils/ducks.py:840
+#: ../utils/ducks.py:918
 #, python-brace-format
 msgid "{hurter.mention}, Just give me digits ! What's {operation}?"
 msgstr ""
 
-#: ../utils/ducks.py:848
+#: ../utils/ducks.py:926
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I didn't know I was asking for the meaning of life. It's "
 "just {operation}. Can you handle that, or is it too mind-boggling for you?"
 msgstr ""
 
-#: ../utils/ducks.py:858
+#: ../utils/ducks.py:936
 #, python-brace-format
 msgid ""
 "{hurter.mention}, seriously? That's not the right answer! I wouldn't say "
 "{operation} is that hard to calculate... Come on!"
 msgstr ""
 
-#: ../utils/ducks.py:866
+#: ../utils/ducks.py:944
 #, python-brace-format
 msgid ""
 "{hurter.mention}, That's not the right answer! What's {operation}? Answer "
 "with `dh!bang <answer>`."
 msgstr ""
 
-#: ../utils/ducks.py:876
+#: ../utils/ducks.py:954
 #, python-brace-format
 msgid ""
 "{hurter.mention}, are you allergic to numbers? Because that's not the "
@@ -4412,14 +4542,14 @@ msgid ""
 "overestimated you. Again."
 msgstr ""
 
-#: ../utils/ducks.py:887
+#: ../utils/ducks.py:965
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I'm starting to think you're not even trying. What's "
 "{operation}? Answer with `dh!bang <answer>`."
 msgstr ""
 
-#: ../utils/ducks.py:897
+#: ../utils/ducks.py:975
 #, python-brace-format
 msgid ""
 "Alright, {hurter.mention}, let's break it down. Math: not a foreign "
@@ -4427,7 +4557,7 @@ msgid ""
 "fingers. What's {operation}?"
 msgstr ""
 
-#: ../utils/ducks.py:908
+#: ../utils/ducks.py:986
 #, python-brace-format
 msgid ""
 "{hurter.mention}, darling, if ignorance were a currency, you'd be a "
@@ -4435,21 +4565,21 @@ msgid ""
 "intellectual wallet?"
 msgstr ""
 
-#: ../utils/ducks.py:918
+#: ../utils/ducks.py:996
 #, python-brace-format
 msgid ""
 "I'm starting to think you're doing this on purpose. What's {operation}? "
 "Answer with `dh!bang <answer>`."
 msgstr ""
 
-#: ../utils/ducks.py:928
+#: ../utils/ducks.py:1006
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I see you're trying the 'random number generator' approach "
 "to math. Newsflash: it's not working. What's {operation}?"
 msgstr ""
 
-#: ../utils/ducks.py:938
+#: ../utils/ducks.py:1016
 #, python-brace-format
 msgid ""
 "{hurter.mention}, if I had a penny for every wrong answer you've given, I'd "
@@ -4457,7 +4587,7 @@ msgid ""
 "of math, be right this time."
 msgstr ""
 
-#: ../utils/ducks.py:948
+#: ../utils/ducks.py:1026
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I've seen toddlers with a better grasp of math than you. "
@@ -4465,7 +4595,7 @@ msgid ""
 "record, you may want to learn from them."
 msgstr ""
 
-#: ../utils/ducks.py:958
+#: ../utils/ducks.py:1036
 #, python-brace-format
 msgid ""
 "{hurter.mention}, is your calculator on vacation? Because your answers are "
@@ -4473,7 +4603,7 @@ msgid ""
 "time; I've got all day to witness this spectacle."
 msgstr ""
 
-#: ../utils/ducks.py:969
+#: ../utils/ducks.py:1047
 #, python-brace-format
 msgid ""
 "Ah, {hurter.mention}, your mathematical prowess is truly a spectacle. I "
@@ -4481,7 +4611,7 @@ msgid ""
 "or should I prepare for disappointment?"
 msgstr ""
 
-#: ../utils/ducks.py:979
+#: ../utils/ducks.py:1057
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I bet if solving this equation was a life skill, you'd be "
@@ -4489,7 +4619,7 @@ msgid ""
 "won't help you here."
 msgstr ""
 
-#: ../utils/ducks.py:989
+#: ../utils/ducks.py:1067
 #, python-brace-format
 msgid ""
 "{hurter.mention}, did you mistake this for a guessing game? It's not 'Who "
@@ -4497,7 +4627,7 @@ msgid ""
 "there are no lifelines for the academically challenged."
 msgstr ""
 
-#: ../utils/ducks.py:1000
+#: ../utils/ducks.py:1078
 #, python-brace-format
 msgid ""
 "{hurter.mention}, your math proficiency is like a rare species – extinct. "
@@ -4505,7 +4635,7 @@ msgid ""
 "called your intellect?"
 msgstr ""
 
-#: ../utils/ducks.py:1010
+#: ../utils/ducks.py:1088
 #, python-brace-format
 msgid ""
 "{hurter.mention}, I'm beginning to think your understanding of numbers is "
@@ -4513,21 +4643,21 @@ msgid ""
 "quantum mechanics problem; it's just basic math."
 msgstr ""
 
-#: ../utils/ducks.py:1022
+#: ../utils/ducks.py:1100
 #, python-brace-format
 msgid ""
 "{hurter.mention}, for fuck sake, just kill me already! Let's do something a "
 "bit easier for you...What's {operation}? "
 msgstr ""
 
-#: ../utils/ducks.py:1051
+#: ../utils/ducks.py:1129
 #, python-brace-format
 msgid ""
 "{hugger.mention} attempted a hug. Cute, but the duck despises you for wiping "
 "out its family, and for failing HARD at math. [**FAIL**: {experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:1059
+#: ../utils/ducks.py:1137
 #, python-brace-format
 msgid ""
 "{hugger.mention} attempted a hug. Adorable, but your affection won't fix the "
@@ -4535,191 +4665,236 @@ msgid ""
 "{experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:1297
+#: ../utils/ducks.py:1371
+msgid "Duck that will need to be found in the map"
+msgstr ""
+
+#: ../utils/ducks.py:1375
 msgid "cartographer"
 msgstr ""
 
-#: ../utils/ducks.py:1316
+#: ../utils/ducks.py:1394
 #, python-brace-format
 msgid "of which one is a cartographer duck"
 msgid_plural "of which {this_ducks_killed} are cartographer ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1329
+#: ../utils/ducks.py:1407
 msgid ""
 "ℹ️ **Cartographer Duck**: Find the duck in the map above, by adding the "
 "letter and the number to the bang command. Example: `dh!bang A1`."
 msgstr ""
 
-#: ../utils/ducks.py:1345
+#: ../utils/ducks.py:1423
 #, python-brace-format
 msgid ""
 "{hurter.mention}, You need to find the duck in the map above! Answer with "
 "`dh!bang <coordinates>`."
 msgstr ""
 
-#: ../utils/ducks.py:1354
+#: ../utils/ducks.py:1432
 #, python-brace-format
 msgid "{hurter.mention}, Give coordinates like so `B3`! `{exc_message}`"
 msgstr ""
 
-#: ../utils/ducks.py:1364
+#: ../utils/ducks.py:1442
 #, python-brace-format
 msgid "{hurter.mention}, that's not the correct answer!"
 msgstr ""
 
-#: ../utils/ducks.py:1381
+#: ../utils/ducks.py:1455
+msgid ""
+"A baby duck. You shouldn't kill a baby duck. If you do, your exp will suffer."
+msgstr ""
+
+#: ../utils/ducks.py:1459
 msgid "baby"
 msgstr ""
 
-#: ../utils/ducks.py:1392
+#: ../utils/ducks.py:1472
 #, python-brace-format
 msgid ""
-"[{hurter.mention}] I'm sorry Hal, I'm afraid I can't do that <https://youtu."
-"be/ARJ8cAGm6JE?t=58>."
+"[{hurter.mention}] I'm sorry Hal, I'm afraid I can't do that <https://"
+"youtu.be/ARJ8cAGm6JE?t=58>."
 msgstr ""
 
-#: ../utils/ducks.py:1404
+#: ../utils/ducks.py:1484
 #, python-brace-format
 msgid "of which one is a baby duck"
 msgid_plural "of which {this_ducks_killed} are baby ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1415
+#: ../utils/ducks.py:1495
 #, python-brace-format
 msgid "{killer.mention} killed the Baby Duck [**Baby**: {won_experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:1445
+#: ../utils/ducks.py:1525
 #, python-brace-format
 msgid ""
-"{hugger.mention} hugged the duck in {spawned_for_str}. So cute! [**Hug**: "
-"+{experience} exp]"
+"{hugger.mention} hugged the duck in {spawned_for_str}. So cute! [**Hug**: +"
+"{experience} exp]"
 msgstr ""
 
-#: ../utils/ducks.py:1459
+#: ../utils/ducks.py:1533
+msgid "Duck worth twice the usual experience"
+msgstr ""
+
+#: ../utils/ducks.py:1539
 msgid "golden"
 msgstr ""
 
-#: ../utils/ducks.py:1464
+#: ../utils/ducks.py:1544
 #, python-brace-format
 msgid "of which one is a golden duck"
 msgid_plural "of which {this_ducks_killed} are golden ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1480
+#: ../utils/ducks.py:1555
+msgid "Worthless duck (half the exp)"
+msgstr ""
+
+#: ../utils/ducks.py:1560
 msgid "plastic"
 msgstr ""
 
-#: ../utils/ducks.py:1485
+#: ../utils/ducks.py:1565
 #, python-brace-format
 msgid "of which one is made of plastic"
 msgid_plural "of which {this_ducks_killed} are made of plastic"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1503
+#: ../utils/ducks.py:1579
+msgid "This duck kills every other duck on the channel when leaving"
+msgstr ""
+
+#: ../utils/ducks.py:1583
 msgid "kamikaze"
 msgstr ""
 
-#: ../utils/ducks.py:1508
+#: ../utils/ducks.py:1588
 #, python-brace-format
 msgid "of which one is a kamikaze duck"
 msgid_plural "of which {this_ducks_killed} are kamikaze ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1524
+#: ../utils/ducks.py:1600
+msgid "This duck is not really a duck..."
+msgstr ""
+
+#: ../utils/ducks.py:1604
 msgid "mechanical"
 msgstr ""
 
-#: ../utils/ducks.py:1548
+#: ../utils/ducks.py:1630
 #, python-brace-format
 msgid "of which one is a mechanical duck"
 msgid_plural "of which {this_ducks_killed} are mechanical ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1562
+#: ../utils/ducks.py:1644
 #, python-brace-format
 msgid ""
 "Damn, {killer.mention}, you suck! You killed a mechanical duck! I wonder who "
 "made it? [exp: {won_experience}]"
 msgstr ""
 
-#: ../utils/ducks.py:1568
+#: ../utils/ducks.py:1650
 #, python-brace-format
 msgid ""
 "Damn, {killer.mention}, you suck! You killed a mechanical duck! All of this "
 "is {creator.mention}'s fault! [exp: {won_experience}]"
 msgstr ""
 
-#: ../utils/ducks.py:1589
+#: ../utils/ducks.py:1667
+msgid "A duck with many lives to spare."
+msgstr ""
+
+#: ../utils/ducks.py:1671
 msgid "super"
 msgstr ""
 
-#: ../utils/ducks.py:1600
+#: ../utils/ducks.py:1682
 #, python-brace-format
 msgid "of which one is a super duck"
 msgid_plural "of which {this_ducks_killed} are super ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1624
+#: ../utils/ducks.py:1702
+msgid "This duck will spawn two more when she dies."
+msgstr ""
+
+#: ../utils/ducks.py:1706
 msgid "moad"
 msgstr ""
 
-#: ../utils/ducks.py:1629
+#: ../utils/ducks.py:1711
 #, python-brace-format
 msgid "of which one is a MOAD"
 msgid_plural "of which {this_ducks_killed} are MOADs"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1654
+#: ../utils/ducks.py:1732
+msgid "This duck will resist a damage of 1."
+msgstr ""
+
+#: ../utils/ducks.py:1736
 msgid "armored"
 msgstr ""
 
-#: ../utils/ducks.py:1659
+#: ../utils/ducks.py:1741
 #, python-brace-format
 msgid "of which one is an armored duck"
 msgid_plural "of which {this_ducks_killed} are armored ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1683
+#: ../utils/ducks.py:1765
 #, python-brace-format
 msgid ""
 "{hurter.mention} hurt the duck [**ARMORED duck detected**: {lives_left}/"
 "{total_lives}][**Damage** : -{damage}]"
 msgstr ""
 
-#: ../utils/ducks.py:1691
+#: ../utils/ducks.py:1773
 #, python-brace-format
 msgid ""
 "{hurter.mention} hurt the duck [**ARMORED duck detected**][**Damage** : -"
 "{damage}]"
 msgstr ""
 
-#: ../utils/ducks.py:1702
+#: ../utils/ducks.py:1780
+msgid "A normal duck that only spawns at night."
+msgstr ""
+
+#: ../utils/ducks.py:1784
 msgid "night"
 msgstr ""
 
-#: ../utils/ducks.py:1707
+#: ../utils/ducks.py:1789
 #, python-brace-format
 msgid "of which one is a night duck"
 msgid_plural "of which {this_ducks_killed} are night ducks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ../utils/ducks.py:1719
+#: ../utils/ducks.py:1797
+msgid "An un-miss-able duck that you can only shot at night"
+msgstr ""
+
+#: ../utils/ducks.py:1801
 msgid "sleeping"
 msgstr ""
 
-#: ../utils/ducks.py:1724
+#: ../utils/ducks.py:1806
 #, python-brace-format
 msgid "of which one is a sleeping duck"
 msgid_plural "of which {this_ducks_killed} are sleeping ducks"
@@ -5017,7 +5192,7 @@ msgid "The ghost never appeared."
 msgstr ""
 
 #: ../utils/ducks_config.py:361
-msgid "Invisible Duck"
+msgid "Boooo Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:361
@@ -5025,15 +5200,15 @@ msgid "Ghost Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:361
-msgid "Boooo Duck"
-msgstr ""
-
-#: ../utils/ducks_config.py:370
-msgid "Pr. Duck"
+msgid "Invisible Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:370
 msgid "EnsDuck"
+msgstr ""
+
+#: ../utils/ducks_config.py:370
+msgid "Pr. Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:378 ../utils/ducks_config.py:379
@@ -5058,11 +5233,7 @@ msgid "**COIIIIIINNNNNN**!"
 msgstr ""
 
 #: ../utils/ducks_config.py:386
-msgid "Smol Duck"
-msgstr ""
-
-#: ../utils/ducks_config.py:386
-msgid "Mini Duck"
+msgid "Duckie"
 msgstr ""
 
 #: ../utils/ducks_config.py:386
@@ -5070,11 +5241,11 @@ msgid "Ducky"
 msgstr ""
 
 #: ../utils/ducks_config.py:386
-msgid "Duckie"
+msgid "Mini Duck"
 msgstr ""
 
-#: ../utils/ducks_config.py:393
-msgid "£!"
+#: ../utils/ducks_config.py:386
+msgid "Smol Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:393
@@ -5083,6 +5254,10 @@ msgstr ""
 
 #: ../utils/ducks_config.py:393
 msgid "It's free money"
+msgstr ""
+
+#: ../utils/ducks_config.py:393
+msgid "£!"
 msgstr ""
 
 #: ../utils/ducks_config.py:394
@@ -5094,15 +5269,11 @@ msgid "Golden Goose"
 msgstr ""
 
 #: ../utils/ducks_config.py:394
-msgid "Shiny Duck"
-msgstr ""
-
-#: ../utils/ducks_config.py:394
 msgid "Rich Duck"
 msgstr ""
 
-#: ../utils/ducks_config.py:401
-msgid "£?"
+#: ../utils/ducks_config.py:394
+msgid "Shiny Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:401
@@ -5111,6 +5282,10 @@ msgstr ""
 
 #: ../utils/ducks_config.py:401
 msgid "It's paid money"
+msgstr ""
+
+#: ../utils/ducks_config.py:401
+msgid "£?"
 msgstr ""
 
 #: ../utils/ducks_config.py:402
@@ -5162,10 +5337,6 @@ msgid "Omega Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:430
-msgid "BZZZZZAAAAK"
-msgstr ""
-
-#: ../utils/ducks_config.py:430
 msgid "BZAAAACK"
 msgstr ""
 
@@ -5173,16 +5344,20 @@ msgstr ""
 msgid "BZAACK"
 msgstr ""
 
+#: ../utils/ducks_config.py:430
+msgid "BZZZZZAAAAK"
+msgstr ""
+
 #: ../utils/ducks_config.py:435
 msgid "Big Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:435
-msgid "Strong Duck"
+msgid "Heavy Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:435
-msgid "Heavy Duck"
+msgid "Strong Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:442
@@ -5190,7 +5365,7 @@ msgid "**I am your mother...**"
 msgstr ""
 
 #: ../utils/ducks_config.py:449
-msgid "Ms. Duck"
+msgid "MOAD"
 msgstr ""
 
 #: ../utils/ducks_config.py:449
@@ -5202,23 +5377,19 @@ msgid "Mommy"
 msgstr ""
 
 #: ../utils/ducks_config.py:449
-msgid "MOAD"
-msgstr ""
-
-#: ../utils/ducks_config.py:449
 msgid "Mooooom"
 msgstr ""
 
-#: ../utils/ducks_config.py:461
-msgid "Dockolumbus"
+#: ../utils/ducks_config.py:449
+msgid "Ms. Duck"
 msgstr ""
 
 #: ../utils/ducks_config.py:461
 msgid "Cartographer Duck"
 msgstr ""
 
-#: ../utils/ducks_config.py:469
-msgid "*coin*"
+#: ../utils/ducks_config.py:461
+msgid "Dockolumbus"
 msgstr ""
 
 #: ../utils/ducks_config.py:469
@@ -5227,6 +5398,10 @@ msgstr ""
 
 #: ../utils/ducks_config.py:469
 msgid "*Shhhhh*"
+msgstr ""
+
+#: ../utils/ducks_config.py:469
+msgid "*coin*"
 msgstr ""
 
 #: ../utils/ducks_config.py:476
@@ -5297,11 +5472,11 @@ msgid "Someone inflated a super duck, and now they are EVEN BIGGER!!"
 msgstr ""
 
 #: ../utils/events.py:37
-msgid "Windy weather"
+msgid "Bullets are deflected by some strong wind."
 msgstr ""
 
 #: ../utils/events.py:37
-msgid "Bullets are deflected by some strong wind."
+msgid "Windy weather"
 msgstr ""
 
 #: ../utils/events.py:39
@@ -5312,6 +5487,181 @@ msgstr ""
 msgid ""
 "AP and Explosive ammo are disabled. Super ducks are worth more exp, since "
 "they are getting rare."
+msgstr ""
+
+#: ../utils/events.py:43
+msgid "Equalizer"
+msgstr ""
+
+#: ../utils/events.py:44
+msgid ""
+"Ducks are angered that long time hunters get prestige bonuses and are "
+"encouraged to kill even more of their families. They will steal some "
+"prestige bonuses when they can in order to ensure a fairer game for all."
+msgstr ""
+
+#: ../utils/events.py:48
+msgid "Haunted house"
+msgstr ""
+
+#: ../utils/events.py:49
+msgid ""
+"As it turns dark, the ducks also change with the times.  Be prepared to "
+"check if there’s a duck lurking in the corner!"
+msgstr ""
+
+#: ../utils/events.py:52
+msgid ""
+"Beware! Ducks have obtained their own rifles, and will retaliate against "
+"hunters that shoot at them."
+msgstr ""
+
+#: ../utils/events.py:52
+msgid "Duck revolution"
+msgstr ""
+
+#: ../utils/events.py:54
+msgid ""
+"A sandstorm has rolled in, causing the power of clovers to be weakened. It "
+"may also be difficult to buy new clovers due to the drought."
+msgstr ""
+
+#: ../utils/events.py:54
+msgid "Dust bowl"
+msgstr ""
+
+#: ../utils/events.py:57
+msgid ""
+"Claim your free gift! The first kill you do this hour will award you a lot "
+"of experience."
+msgstr ""
+
+#: ../utils/events.py:57
+msgid "Holiday bonus"
+msgstr ""
+
+#: ../utils/events.py:59
+msgid "Blossoming flowers"
+msgstr ""
+
+#: ../utils/events.py:59
+msgid ""
+"Flowers are blooming this season, so all four leaf clover values are "
+"increased for the hour. Enjoy the prosperity!"
+msgstr ""
+
+#: ../utils/events.py:61
+msgid "Garbage collection"
+msgstr ""
+
+#: ../utils/events.py:61
+msgid ""
+"It's hunting season, and hunters left some items behind. One person's trash "
+"can end up being your treasure, so enjoy the extra loot you find!"
+msgstr ""
+
+#: ../utils/events.py:64
+msgid ""
+"Check back during the next two hours to see what the next events will be!"
+msgstr ""
+
+#: ../utils/events.py:64
+msgid "Stay tuned"
+msgstr ""
+
+#: ../utils/events.py:66
+msgid "Calm times ahead"
+msgstr ""
+
+#: ../utils/events.py:66
+msgid "Looks like clear skies ahead. Enjoy killing ducks in the meantime!"
+msgstr ""
+
+#: ../utils/formats.py:51
+msgid ""
+"Renders a table in rST format.\n"
+"\n"
+"Example:\n"
+"\n"
+"+-------+-----+\n"
+"| Name  | Age |\n"
+"+-------+-----+\n"
+"| Alice | 24  |\n"
+"|  Bob  | 19  |\n"
+"+-------+-----+"
+msgstr ""
+
+#: ../utils/human_time.py:2
+msgid ""
+"This utils file was stolen from R. Danny source code and allow you to "
+"interact with time.\n"
+"\n"
+"ShortTime, HumanTime, Time, FutureTime and UserFriendlyTime are converters "
+"that can be used to request time inputs\n"
+"\n"
+"ShortTime: 10m, 15s, 10m15s ...\n"
+"HumanTime: tomorrow, ... (uses parsedatetime)\n"
+"Time: Both HumanTime and ShortTime\n"
+"FutureTime: Time, but only future\n"
+"UserFriendlyTime: FutureTime, but allow omission of quotes\n"
+"\n"
+"human_timedelta convert two datetimes to a string that is humanised to tell "
+"how long went between dt and source."
+msgstr ""
+
+#: ../utils/human_time.py:102
+msgid "That way quotes aren't absolutely necessary."
+msgstr ""
+
+#: ../utils/interaction.py:158
+msgid ""
+"Add zero-width spaces and replace lookalikes characters in a string to make "
+"it harder to detect for bots"
+msgstr ""
+
+#: ../utils/inventory_items.py:53
+msgid "Check if a item is in a given inventory"
+msgstr ""
+
+#: ../utils/inventory_items.py:59
+msgid "Count uses of the item in a given inventory"
+msgstr ""
+
+#: ../utils/inventory_items.py:65
+msgid ""
+"Adds (one use of) the item to an inventory. Doesn't save the given inventory."
+msgstr ""
+
+#: ../utils/inventory_items.py:75
+msgid ""
+"Removes (one use of) the item from an inventory. Doesn't save the given "
+"inventory."
+msgstr ""
+
+#: ../utils/inventory_items.py:85
+msgid "Removes the item from an inventory. Doesn't save the given inventory."
+msgstr ""
+
+#: ../utils/inventory_items.py:101
+msgid ""
+"Use the given item in a given context channel. Accept db_* to avoid "
+"duplicate queries,\n"
+"and to save the objects."
+msgstr ""
+
+#: ../utils/inventory_items.py:114
+msgid "Convenience method to give the item to a user"
+msgstr ""
+
+#: ../utils/inventory_items.py:136
+msgid "Convenience method to make a user use the item"
+msgstr ""
+
+#: ../utils/inventory_items.py:171
+msgid ""
+"Use the given item in a given context channel. Accept db_user and db_channel "
+"to avoid duplicate queries,\n"
+"and to save the objects."
 msgstr ""
 
 #: ../utils/inventory_items.py:176
@@ -5366,69 +5716,81 @@ msgstr ""
 msgid "Reading it will give you a lot of experience ?"
 msgstr ""
 
+#: ../utils/inventory_items.py:266
+msgid "A painted wall"
+msgstr ""
+
 #: ../utils/inventory_items.py:267
+msgid "The paint is now dry. GG."
+msgstr ""
+
+#: ../utils/inventory_items.py:277
+msgid "You broke the fourth wall."
+msgstr ""
+
+#: ../utils/inventory_items.py:283
 msgid "A bullet"
 msgstr ""
 
-#: ../utils/inventory_items.py:269
+#: ../utils/inventory_items.py:285
 msgid ""
 "This is just a normal bullet, but it might help you to get that special "
 "achievement."
 msgstr ""
 
-#: ../utils/inventory_items.py:282
+#: ../utils/inventory_items.py:298
 msgid "✨ Oh, is this a bullet ?"
 msgstr ""
 
-#: ../utils/inventory_items.py:286
+#: ../utils/inventory_items.py:302
 msgid "A good ol' egg"
 msgstr ""
 
-#: ../utils/inventory_items.py:287
+#: ../utils/inventory_items.py:303
 msgid "Crack it open !"
 msgstr ""
 
-#: ../utils/inventory_items.py:304
+#: ../utils/inventory_items.py:320
 msgid "✨ Oh look, ducks! Ducks are everywhere!"
 msgstr ""
 
-#: ../utils/inventory_items.py:308
+#: ../utils/inventory_items.py:324
 msgid "A free card for magazines"
 msgstr ""
 
-#: ../utils/inventory_items.py:309
+#: ../utils/inventory_items.py:325
 msgid "Redeem it to refill your weapon."
 msgstr ""
 
-#: ../utils/inventory_items.py:332
+#: ../utils/inventory_items.py:348
 msgid "✨ Yay! Free ammo!"
 msgstr ""
 
-#: ../utils/inventory_items.py:334
+#: ../utils/inventory_items.py:350
 msgid "❌ Your ammo is already full!"
 msgstr ""
 
-#: ../utils/inventory_items.py:339
+#: ../utils/inventory_items.py:355
 msgid "A welcome gift"
 msgstr ""
 
-#: ../utils/inventory_items.py:340
+#: ../utils/inventory_items.py:356
 msgid "Open it in your inventory"
 msgstr ""
 
-#: ../utils/inventory_items.py:351
+#: ../utils/inventory_items.py:367
 msgid "A clean box of foie gras"
 msgstr ""
 
-#: ../utils/inventory_items.py:352
+#: ../utils/inventory_items.py:368
 msgid "The boss dropped that when he died"
 msgstr ""
 
-#: ../utils/inventory_items.py:366
+#: ../utils/inventory_items.py:382
 msgid "A little something for helping the bot"
 msgstr ""
 
-#: ../utils/inventory_items.py:367
+#: ../utils/inventory_items.py:383
 msgid "Thanks for voting for DuckHunt"
 msgstr ""
 
@@ -5616,6 +5978,10 @@ msgstr ""
 msgid "unemployed due to extinction of the duck species"
 msgstr ""
 
+#: ../utils/models.py:129
+msgid "This class stores the state of a channel, counting the ducks left."
+msgstr ""
+
 #: ../utils/models.py:440 ../utils/models.py:454
 #, python-brace-format
 msgid "This is not a valid level. Choose between {levels}"
@@ -5625,26 +5991,201 @@ msgstr ""
 msgid "Can't set such a high level"
 msgstr ""
 
-#: ../utils/models.py:998
+#: ../utils/models.py:799
+msgid "Reset a player data, persisting his/her ID. What's left to do is."
+msgstr ""
+
+#: ../utils/models.py:1008
 msgid "You leveled up!"
 msgstr ""
 
-#: ../utils/models.py:1002
+#: ../utils/models.py:1012
 msgid "You leveled down!"
+msgstr ""
+
+#: ../utils/views.py:16
+msgid ""
+"Return a modified, probably invalid but \"good enough\" context for use with "
+"the commands extensions.\n"
+"The referenced message is invalid, but the author is the user that clicked.\n"
+"\n"
+"This might not work in DMs"
+msgstr ""
+
+#: ../utils/views.py:43
+msgid ""
+"Makes buttons bigger, by padding them using invisible characters.\n"
+"It works well on desktop, but not very well on mobile, because text might be "
+"truncated there.\n"
+"\n"
+"Use with caution."
+msgstr ""
+
+#: ../utils/views.py:53
+msgid ""
+"Adds a new argument to button creation : the total length of the button "
+"(invalid if higher than 80)."
+msgstr ""
+
+#: ../utils/views.py:64
+msgid "Override this function to change how padding is applied to the label"
+msgstr ""
+
+#: ../utils/views.py:71
+msgid "Optional[:class:`str`]: The label of the button, if available."
+msgstr ""
+
+#: ../utils/views.py:80
+msgid ""
+"Add this to prevent the action from erroring out client-side, by deferring "
+"it anyway."
+msgstr ""
+
+#: ../utils/views.py:96
+msgid ""
+"Button to execute a command. A list of args and kwargs can be passed to run "
+"the command with those args."
+msgstr ""
+
+#: ../utils/views.py:113
+msgid ""
+"Get all the command arguments. By default, this uses the list provided when "
+"creating the button,\n"
+"but behavior can be changed here."
+msgstr ""
+
+#: ../utils/views.py:120
+msgid ""
+"Get all the command keyword arguments. By default, this uses the dictionary "
+"provided when creating\n"
+"the button, but behavior can be changed here."
 msgstr ""
 
 #: ../utils/views.py:135
 msgid "❌ You cannot run this command."
 msgstr ""
 
-#: ../utils/views.py:232
+#: ../utils/views.py:151
+msgid "Nicer view subclass, providing some convenience methods for subclasses."
+msgstr ""
+
+#: ../utils/views.py:162
+msgid ""
+"Disable all the items in the view. You MUST edit the message (see "
+"refresh_message) to disable the buttons in the message."
+msgstr ""
+
+#: ../utils/views.py:171
+msgid ""
+"Used to send the view in a message somewhere. Use this to be able to call "
+"refresh_message later.\n"
+"\n"
+"Args and kwargs are passed to the where.send method."
+msgstr ""
+
+#: ../utils/views.py:184
+msgid "Refresh the view on the message where it was sent."
+msgstr ""
+
+#: ../utils/views.py:197
+msgid "Returns a list of users authorized to run the callback."
+msgstr ""
+
+#: ../utils/views.py:203
+msgid ""
+"Check if the user is authorized to run the callback.\n"
+"\n"
+"Parameters\n"
+"-----------\n"
+"interaction: :class:`.Interaction`\n"
+"    The interaction that triggered this UI item."
+msgstr ""
+
+#: ../utils/views.py:222
+msgid ""
+"Function ran when the authorization check failed. Use this to send a message "
+"to the user\n"
+"instead of just failing the view in the client.\n"
+"\n"
+"Parameters\n"
+"-----------\n"
+"interaction: :class:`.Interaction`\n"
+"    The interaction that triggered this UI item."
+msgstr ""
+
+#: ../utils/views.py:235
 msgid "❌ You are not allowed to click on this button"
 msgstr ""
 
-#: ../utils/views.py:318
+#: ../utils/views.py:240
+msgid ""
+"Mixin to automatically disable buttons in the view when the view times out."
+msgstr ""
+
+#: ../utils/views.py:252
+msgid ""
+"A View that will run a command when the button inside is clicked.\n"
+"If you give a persistance_id, you'll have to register the view with the bot "
+"when starting it.\n"
+"\n"
+"Invoke like so:\n"
+"view = CommandView(bot, command, authorized_users=[ctx.author.id], "
+"label=_('Do something'), style=discord.ButtonStyle.grey)\n"
+"\n"
+"This view won't be persisted when command_args, command_kwargs or "
+"authorized_users are passed."
+msgstr ""
+
+#: ../utils/views.py:331
+msgid "Sends a confirmation view, with two buttons : cancel and confirm."
+msgstr ""
+
+#: ../utils/views.py:340
 msgid "Cancel"
 msgstr ""
 
-#: ../utils/views.py:319
+#: ../utils/views.py:341
 msgid "Confirm"
+msgstr ""
+
+#: ../utils/views.py:362
+msgid ""
+"Run the whole confirmation flow: send the view, wait for input (or timeout), "
+"and return the status\n"
+"\n"
+"If this returns True, the action was confirmed.\n"
+"If this returns False, the action was cancelled.\n"
+"If this returns None, a timeout happened."
+msgstr ""
+
+#: ../utils/views.py:377
+msgid ""
+"Restrict buttons to the user that triggered the confirmation.\n"
+"\n"
+"Parameters\n"
+"-----------\n"
+"interaction: :class:`.Interaction`\n"
+"    The interaction that triggered this UI item."
+msgstr ""
+
+#: ../utils/views.py:391
+msgid ""
+"A basic button to demonstrate the above system. This shows a fake, rick-"
+"rolling \"you've got Nitro\" embed+button."
+msgstr ""
+
+#: ../utils/views.py:418
+msgid "The view for the nitro button above."
+msgstr ""
+
+#: ../utils/views.py:431
+msgid "The full view process for the nitro button above."
+msgstr ""
+
+#: ../utils/views.py:448
+msgid ""
+"Convenience function to initialize CommandViews for every command in the "
+"bot, making them persist.\n"
+"\n"
+"Note that CommandViews with parameters are not persisted by default."
 msgstr ""
